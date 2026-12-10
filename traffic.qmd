@@ -1,0 +1,70 @@
+---
+title: "Website Analytics"
+subtitle: "How I measure this portfolio in Google Analytics 4"
+description: "GA4 measurement plan, tracking setup, and traffic report for Aldo Naranjo's portfolio website, including key events for resume downloads and presentation views."
+---
+
+## Why measure a portfolio?
+
+A portfolio is a small marketing funnel. A recruiter arrives from LinkedIn or a job application, scans the Home page, opens one or two projects, and either downloads the resume or leaves. GA4 shows which of those steps actually happen, so I can improve the site the same way I would improve a client's landing page.
+
+## Measurement plan
+
+| Business question | GA4 metric or event | Where to find it |
+|:--|:--|:--|
+| Is anyone visiting, and from where? | Users, sessions, session source / medium | Reports › Acquisition › Traffic acquisition |
+| Which work gets attention? | Views by page title, engagement time | Reports › Engagement › Pages and screens |
+| Do visitors take the next step? | `resume_download` and `deck_open` key events | Reports › Engagement › Events |
+| Do people stay or bounce? | Engagement rate, average engagement time | Reports › Engagement › Overview |
+| What devices do recruiters use? | Device category | Reports › Tech › Overview |
+
+The two **key events** matter most because they are the portfolio's conversions: a resume download means a visitor is seriously considering me, and opening the deck means they wanted to see how I present.
+
+## How tracking is set up
+
+1. **GA4 property and web stream.** Created a property for this site and a web data stream for `naran115.github.io`. Enhanced measurement is on, so page views, scrolls, outbound clicks, and file downloads are collected automatically.
+2. **Tag on every page.** The Google tag lives in one file, `_ga4.html`, and Quarto adds it to the `<head>` of every page through `_quarto.yml`:
+
+```{.yaml filename="_quarto.yml"}
+format:
+  html:
+    include-in-header: _ga4.html
+```
+
+3. **Custom events.** A short script in the same file sends a `resume_download` event when the PDF link is clicked and a `deck_open` event when the presentation is opened. Both are marked as key events in GA4.
+4. **Search engine readiness.** Every page has a title and meta description, the site publishes a `sitemap.xml` and `robots.txt`, and Open Graph tags give the site a branded preview card when it is shared on LinkedIn.
+
+## Traffic report
+
+::: {.teal-callout}
+**Data window.** Tracking went live on **December 10, 2026**, so this report covers the first days of data. Standard GA4 reports take 24 to 48 hours to process, which means the earliest numbers come from the **Realtime** report.
+:::
+
+::: {#ga4-snapshot}
+The first Realtime snapshot will be added here after the launch day visits are recorded.
+:::
+
+## What I expect to learn, and what I will change
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### If most traffic comes from LinkedIn
+Feature the strongest project at the top of Home and add a short "start here" path for recruiters.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### If people open projects but skip the resume
+Add a resume button to the bottom of each case study, where interest is highest.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### If engagement time is short on analytics pages
+Lead each analytics project with the business takeaway before any methods or code.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### If mobile visits dominate
+Check every chart and table at phone width, since recruiters often browse between meetings.
+:::
+:::
+
+## Limits of this data
+
+A new personal site has small numbers, so early results describe behavior rather than prove it. My own visits and classmates reviewing the site this week will inflate the first few days, so I will add an internal traffic filter for my own IP address and read early numbers with that in mind. The plan is to read trends monthly once there is steady traffic from applications and LinkedIn.

@@ -1,12 +1,23 @@
 [
   {
-    "listing": "/listings.html",
+    "listing": "/analytics.html",
     "items": [
-      "/projects/cchm-cep.html",
-      "/projects/google-ads.html",
-      "/projects/wellness-ranch.html",
-      "/projects/sql-portfolio.html",
-      "/projects/lakewood-halloween.html"
+      "/projects/analytics/cchm-cep.html",
+      "/projects/analytics/case31-series.html",
+      "/projects/analytics/sem.html",
+      "/projects/analytics/revealjs.html",
+      "/projects/analytics/ga4-traffic.html",
+      "/projects/analytics/bigquery-looker.html",
+      "/projects/analytics/sql-portfolio.html"
+    ]
+  },
+  {
+    "listing": "/digital-marketing.html",
+    "items": [
+      "/projects/marketing/google-ads.html",
+      "/projects/marketing/gtm-tracking.html",
+      "/projects/marketing/wellness-ranch.html",
+      "/projects/marketing/lakewood-halloween.html"
     ]
   }
 ]

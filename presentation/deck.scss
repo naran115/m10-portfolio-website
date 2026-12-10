@@ -1,0 +1,50 @@
+/*-- scss:defaults --*/
+$brand-teal:    #00695C;
+$brand-teal-dk: #004D40;
+$brand-teal-lt: #E0F2F1;
+$brand-coral:   #E4572E;
+
+$body-bg:              #FFFFFF;
+$body-color:           #263238;
+$link-color:           $brand-teal;
+$presentation-heading-color: $brand-teal-dk;
+$presentation-heading-font-weight: 800;
+$presentation-font-size-root: 34px;
+$font-family-sans-serif: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+$presentation-heading-font: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+/*-- scss:rules --*/
+.reveal h2 { letter-spacing: -0.02em; }
+.reveal h2::after {
+  content: ""; display: block; width: 90px; height: 6px;
+  background: $brand-teal; border-radius: 3px; margin-top: 0.3em;
+}
+// Big number callouts
+.big-stat { font-size: 3.2em; font-weight: 800; color: $brand-teal; line-height: 1; }
+.big-stat.coral { color: $brand-coral; }
+.stat-label { font-size: 0.75em; color: #546E7A; }
+// Tinted insight box
+.insight {
+  background: $brand-teal-lt; border-left: 10px solid $brand-teal;
+  border-radius: 10px; padding: 0.5em 0.8em; font-size: 0.85em;
+}
+// Decision cards on the closing slide
+.decision {
+  border: 2px solid $brand-teal-lt; border-radius: 14px; padding: 0.6em 0.7em;
+  height: 100%; font-size: 0.7em;
+  h3 { color: $brand-teal; font-size: 1.3em; margin: 0 0 0.3em; }
+}
+// Section divider slides use a dark background set per slide
+.reveal .slide-background.section-bg { background: $brand-teal-dk; }
+.reveal section.divider h1, .reveal section.divider h2, .reveal section.divider p { color: #fff; }
+.reveal section.divider h2::after { background: $brand-teal-lt; }
+.reveal .slide-number { color: $brand-teal; }
+.reveal .footer { color: #78909C; font-size: 0.45em; }
+.reveal .progress span { background: $brand-teal; }
+.reveal section.title-slide h1, .reveal section.title-slide .subtitle,
+.reveal section.title-slide .quarto-title-author-name, .reveal section.title-slide .date { color: #fff; }
+.reveal section.divider a { color: #B2DFDB; text-decoration: underline; }
+// Keep charts from pushing text into the footer
+.reveal .cell-output-display img { max-height: 340px; width: auto; display: block; margin: 0 auto; }
+.reveal .columns .cell-output-display img { max-height: 380px; }
+.reveal .slides section .insight { margin-top: 0.4em; }

@@ -1,0 +1,11 @@
+---
+title: "Member Insights Deck (Revealjs)"
+description: "A custom styled Revealjs presentation that turns the credit union survey into three decisions for the board."
+order: 4
+image: images/revealjs.png
+categories: [Revealjs, Quarto, Python, Presentation]
+---
+
+The full deck, plus notes on how each slide was styled, is on its own page.
+
+[Open the presentation page →](../../presentation.qmd){.big-button}

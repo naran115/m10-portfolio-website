@@ -1,0 +1,33 @@
+---
+title: "Credit Union Member Survey: Full Analysis Series"
+description: "Six reports that take one 128 member survey from raw data to tested hypotheses, all in R and Quarto."
+order: 2
+image: images/case31-series.png
+categories: [R, Survey Research, Hypothesis Testing, Quarto]
+---
+
+**Course:** IBM 6500 Customer Insight Methods and Survey Research, Cal Poly Pomona**Data:** Case 31, Employees Federal Credit Union member survey (128 respondents, SPSS file)**Audience:** The credit union's board of directors
+
+## The business problem
+
+The board wanted to know why members borrow from other institutions, how aware members are of the credit union's services, and how members judge its employees and operations.
+
+## How the work builds
+
+| Step | Report | Methods |
+|:--|:--|:--|
+| 1 | Data preparation | Labelled SPSS data, recoding, reverse coding, reliability screen |
+| 2 | [R1, R2, R5, R6 summary](https://naran115.github.io/ic11-2-case31/Naranjo,%20Aldo-IC11-2-Case31-Summary-R1-R2-R5-R6.html) | Frequencies, one sample t tests, chi square goodness of fit |
+| 3 | [Reliability and factor analysis](https://naran115.github.io/ic-case31-reliability-r3-r6/Naranjo,%20Aldo-IC-Case31-Reliability-Factor-R3-R6.html) | Cronbach's alpha, exploratory factor analysis |
+| 4 | [R3, R6, R4 group differences](https://naran115.github.io/ic-case31-r3-r6-r4/Naranjo,%20Aldo-IC-Case31-Summary-R3-R6-R4.html) | Independent t tests, chi square tests of association |
+| 5 | [H1 and H2](https://naran115.github.io/ic-case31-h1-h2/Naranjo,%20Aldo-IC-Case31-Summary-H1-H2.html) | ANOVA and paired comparisons |
+| 6 | [H5a to H5d](https://naran115.github.io/ic-case31-h5/Naranjo,%20Aldo-IC-Case31-Summary-H5a-H5d.html) | Correlation and multiple regression with assumption checks |
+
+## What the board would hear
+
+- **Employees are the strength.** Members rate staff highly, and the four employee items form a reliable index (alpha about 0.87).
+- **Rates are not a selling point.** About 70% call savings rates average, and members see no price edge on loans. Nearly half are unsure whether loan rates beat competitors, which is a messaging gap marketing can close.
+- **Members know the loan products but rarely use them.** The largest group for most services is "aware but have not used," so the opportunity is conversion, not awareness.
+- **Operations rate well,** with two fixable soft spots: statement frequency and confidence in account privacy.
+
+The [Member Insights Deck](../../presentation.qmd) turns these findings into a presentation, and the [structural equation model](sem.qmd) tests how they fit together.

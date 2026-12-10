@@ -3,38 +3,65 @@ project:
   output-dir: docs
   render:
     - index.qmd
+    - digital-marketing.qmd
+    - analytics.qmd
+    - presentation.qmd
+    - presentation/member-insights.qmd
+    - traffic.qmd
+    - resume.qmd
     - dashboard-portal.qmd
     - dashboard.qmd
     - css-scss.qmd
-    - listings.qmd
-    - projects/*.qmd
+    - projects/marketing/*.qmd
+    - projects/analytics/*.qmd
+  resources:
+    - files/
+    - robots.txt
 
 website:
   title: "Aldo Naranjo"
+  description: "Aldo Naranjo, digital marketing account executive and MS Digital Marketing candidate at Cal Poly Pomona. Paid search, conversion tracking, GA4, and marketing analytics in R and SQL."
   site-url: https://naran115.github.io/m10-portfolio-website/
+  favicon: images/favicon.png
   page-navigation: true
   back-to-top-navigation: true
+  open-graph:
+    locale: en_US
+    image: images/og-card.png
+  twitter-card:
+    card-style: summary_large_image
+    image: images/og-card.png
   navbar:
     background: "#00695C"
     left:
       - href: index.qmd
         text: Home
-      - href: dashboard-portal.qmd
-        text: CEP Dashboard
-      - href: css-scss.qmd
-        text: Styling with CSS/SCSS
-      - href: listings.qmd
-        text: Listings
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: analytics.qmd
+        text: Marketing Analytics
+      - href: presentation.qmd
+        text: Member Insights Deck
+      - href: traffic.qmd
+        text: Website Analytics
+      - href: resume.qmd
+        text: Resume
     right:
       - icon: linkedin
         href: https://www.linkedin.com/in/aldonaranjo
         aria-label: LinkedIn
       - icon: github
-        href: https://github.com/naran115/m10-portfolio-website
-        aria-label: GitHub repository
+        href: https://github.com/naran115
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:aldonaranjo.1018@gmail.com
+        aria-label: Email
   page-footer:
     left: "© 2026 Aldo Naranjo · MS Digital Marketing, Cal Poly Pomona"
-    right: "Built with [Quarto](https://quarto.org) and published on GitHub Pages"
+    center:
+      - text: "How this site is styled"
+        href: css-scss.qmd
+    right: "Built with [Quarto](https://quarto.org) · Published on GitHub Pages"
 
 format:
   html:
@@ -47,3 +74,4 @@ format:
     highlight-style: github
     smooth-scroll: true
     link-external-newwindow: true
+    include-in-header: _ga4.html

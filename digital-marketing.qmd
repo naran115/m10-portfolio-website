@@ -1,0 +1,21 @@
+---
+title: "Digital Marketing"
+subtitle: "Client work in paid search, conversion tracking, strategy, and events"
+description: "Digital marketing projects by Aldo Naranjo: a Google Ads turnaround that tripled leads, Google Tag Manager conversion tracking, a nonprofit marketing strategy, and event operations."
+toc: false
+listing:
+  id: dm-projects
+  contents: projects/marketing/*.qmd
+  type: grid
+  sort: "order"
+  categories: false
+  fields: [image, title, description, categories]
+  grid-columns: 2
+  image-height: 200px
+  feed: false
+---
+
+These projects come from agency work, a paid consulting internship, and community events. Each one follows the same structure: the problem, what I did, and what changed.
+
+::: {#dm-projects}
+:::

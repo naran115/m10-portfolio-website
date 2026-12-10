@@ -1,0 +1,90 @@
+---
+title: "Member Insights Deck"
+subtitle: "A Revealjs presentation that turns a 128 member survey into three decisions"
+description: "A custom styled Quarto Revealjs presentation by Aldo Naranjo, with charts built in Python, presenting credit union member survey findings to a board of directors."
+---
+
+## The presentation
+
+**Audience:** the credit union's board of directors. **Goal:** in about five minutes, move from "what members think" to three decisions the board can approve.
+
+::: {.deck-frame}
+<iframe src="presentation/member-insights.html" title="Member Insights Deck" loading="lazy" allowfullscreen></iframe>
+:::
+
+[Open full screen →](presentation/member-insights.html){.big-button} Use the arrow keys to move through slides, press **F** for full screen, **S** for speaker notes, and **M** for the slide menu.
+
+## How the story is built
+
+The deck follows a simple pattern a board can follow without a statistics background. Each section opens with a dark divider slide that states the finding as a headline, then one chart proves it, and a tinted box says what it means.
+
+| Section | Headline | Evidence |
+|:--|:--|:--|
+| 1 | Members love the people, less sure about price | Average agreement on nine statements; the rate question is the only one at neutral |
+| 2 | They know our loans, they just don't use them | Stacked awareness and use bars for eleven services |
+| 3 | Operations run well, two small fixes | Overall rating donut plus statement and privacy results |
+| Close | Three decisions | One recommendation per finding |
+
+## How I styled the slides
+
+Everything visual comes from one custom SCSS theme file, `deck.scss`, layered on top of Revealjs's default theme:
+
+```{.yaml filename="presentation/member-insights.qmd"}
+format:
+  revealjs:
+    theme: [default, deck.scss]
+    slide-number: c/t
+    footer: "Employees Federal Credit Union · Member Survey (n = 128)"
+    title-slide-attributes:
+      data-background-color: "#004D40"
+    auto-stretch: false
+```
+
+**Brand variables.** The theme starts by setting Revealjs's Sass variables to the same teal palette as this website, so headings, links, the progress bar, and slide numbers all match.
+
+```{.scss filename="presentation/deck.scss"}
+/*-- scss:defaults --*/
+$brand-teal:    #00695C;
+$brand-teal-dk: #004D40;
+$brand-teal-lt: #E0F2F1;
+$brand-coral:   #E4572E;   // used only to flag the problem area
+$presentation-heading-color: $brand-teal-dk;
+$presentation-heading-font-weight: 800;
+```
+
+**Reusable classes.** Instead of styling each slide by hand, I wrote a few classes and applied them with Quarto's `{.class}` syntax:
+
+```{.scss filename="presentation/deck.scss"}
+/*-- scss:rules --*/
+.reveal h2::after {            // teal underline under every slide title
+  content: ""; display: block; width: 90px; height: 6px;
+  background: $brand-teal; border-radius: 3px;
+}
+.big-stat { font-size: 3.2em; font-weight: 800; color: $brand-teal; }
+.insight  { background: $brand-teal-lt; border-left: 10px solid $brand-teal;
+            border-radius: 10px; padding: 0.5em 0.8em; }
+.decision { border: 2px solid $brand-teal-lt; border-radius: 14px; }
+```
+
+**Revealjs features used**
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### Layout
+Columns for side by side stats and charts, section divider slides with `background-color`, and a footer on every slide.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### Motion
+Fragments reveal each stat and insight one at a time, an incremental list builds the operations slide, and `auto-animate` carries the "On price" slide into its follow up.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### Live charts
+Every chart is drawn at render time in Python (`pyreadstat`, `pandas`, `matplotlib`) straight from the SPSS file, so the numbers cannot drift from the data.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+#### Presenter tools
+Speaker notes, a slide menu, `c/t` slide numbers, and hash links so any slide can be shared directly.
+:::
+:::
+
+**Color as meaning.** Teal means "strength," light teal means "neutral or secondary," and coral appears only where there is a problem to solve. That single rule lets the board read each chart before I say anything.

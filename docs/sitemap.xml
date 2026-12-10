@@ -1,43 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/projects/wellness-ranch.html</loc>
-    <lastmod>2026-10-25T01:02:30.338Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/analytics/sql-portfolio.html</loc>
+    <lastmod>2026-12-10T23:17:00.740Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/projects/lakewood-halloween.html</loc>
-    <lastmod>2026-10-25T01:02:30.338Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/analytics/revealjs.html</loc>
+    <lastmod>2026-12-10T23:17:00.778Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/projects/cchm-cep.html</loc>
-    <lastmod>2026-10-25T01:02:30.337Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/analytics/cchm-cep.html</loc>
+    <lastmod>2026-12-10T23:17:06.959Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/css-scss.html</loc>
-    <lastmod>2026-10-25T01:00:19.914Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/analytics/bigquery-looker.html</loc>
+    <lastmod>2026-12-10T23:17:00.776Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/dashboard-portal.html</loc>
-    <lastmod>2026-10-25T01:08:24.342Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/marketing/lakewood-halloween.html</loc>
+    <lastmod>2026-12-10T23:17:00.736Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/index.html</loc>
-    <lastmod>2026-10-25T01:02:34.960Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/marketing/google-ads.html</loc>
+    <lastmod>2026-12-10T23:17:00.727Z</lastmod>
   </url>
   <url>
     <loc>https://naran115.github.io/m10-portfolio-website/dashboard.html</loc>
-    <lastmod>2026-10-25T01:40:47.005Z</lastmod>
+    <lastmod>2026-12-10T23:14:20.587Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/listings.html</loc>
-    <lastmod>2026-10-25T01:08:24.341Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/resume.html</loc>
+    <lastmod>2026-12-10T23:21:21.571Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/projects/google-ads.html</loc>
-    <lastmod>2026-10-25T01:02:30.338Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/presentation/member-insights.html</loc>
+    <lastmod>2026-12-10T23:20:01.848Z</lastmod>
   </url>
   <url>
-    <loc>https://naran115.github.io/m10-portfolio-website/projects/sql-portfolio.html</loc>
-    <lastmod>2026-10-25T01:02:30.338Z</lastmod>
+    <loc>https://naran115.github.io/m10-portfolio-website/analytics.html</loc>
+    <lastmod>2026-12-10T23:22:49.341Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/index.html</loc>
+    <lastmod>2026-12-10T23:23:15.248Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/digital-marketing.html</loc>
+    <lastmod>2026-12-10T23:23:15.250Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/presentation.html</loc>
+    <lastmod>2026-12-10T23:20:35.379Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/traffic.html</loc>
+    <lastmod>2026-12-10T23:21:50.235Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/dashboard-portal.html</loc>
+    <lastmod>2026-12-10T23:14:20.587Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/css-scss.html</loc>
+    <lastmod>2026-12-10T23:14:20.587Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/marketing/gtm-tracking.html</loc>
+    <lastmod>2026-12-10T23:17:00.767Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/marketing/wellness-ranch.html</loc>
+    <lastmod>2026-12-10T23:14:20.624Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/analytics/case31-series.html</loc>
+    <lastmod>2026-12-10T23:17:00.768Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/analytics/ga4-traffic.html</loc>
+    <lastmod>2026-12-10T23:17:00.780Z</lastmod>
+  </url>
+  <url>
+    <loc>https://naran115.github.io/m10-portfolio-website/projects/analytics/sem.html</loc>
+    <lastmod>2026-12-10T23:17:06.947Z</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,21 @@
+---
+title: "Marketing Analytics"
+subtitle: "Survey research, statistical modeling, SQL, and dashboards"
+description: "Marketing analytics projects by Aldo Naranjo: survey analysis and structural equation modeling in R, BigQuery and Looker Studio, SQL, GA4 website analytics, and a Revealjs presentation."
+toc: false
+listing:
+  id: analytics-projects
+  contents: projects/analytics/*.qmd
+  type: grid
+  sort: "order"
+  categories: false
+  fields: [image, title, description, categories]
+  grid-columns: 2
+  image-height: 200px
+  feed: false
+---
+
+Most of this work was built in R, Python, and SQL during my MS in Digital Marketing, and every report is reproducible: the code, data, and published output live on GitHub. The analyses move from basic questions ("what do members think?") to models that test why ("what actually drives loyalty?").
+
+::: {#analytics-projects}
+:::

@@ -1,0 +1,62 @@
+---
+title: "Resume"
+subtitle: "Account Executive · Digital Marketing · Bilingual English and Spanish"
+description: "Resume of Aldo Naranjo: Account Executive at Unbiazed LLC, MS Digital Marketing candidate at Cal Poly Pomona, with experience in Google Ads, GA4, Google Tag Manager, and client management."
+---
+
+[Download PDF](files/Aldo_Naranjo_Resume.pdf){.big-button download="Aldo_Naranjo_Resume.pdf"}
+
+Digital marketing account executive completing an MS in Digital Marketing, with a PPC analyst background that grounds client conversations in real performance data. I lead client meetings and presentations, guide website and landing page work with the design team, and manage paid search, conversion tracking, and reporting across 15 accounts.
+
+## Experience
+
+::: {.resume-section}
+### Account Executive (role grew from PPC Analyst)
+[Unbiazed LLC · Brea, CA · February 2026 to present]{.resume-meta}
+
+- Lead client meetings across 15 accounts and build the presentation decks for them, reviewing performance, explaining results in plain language, and agreeing on next steps
+- Brief the design team on new website and landing pages, walking them through layout, content, and reference examples so each build matches the client's goals
+- Manage Google Ads campaigns, including a bidding strategy rebuild that roughly tripled monthly leads for a lead generation account ([case study](projects/marketing/google-ads.qmd))
+- Configure conversion tracking in Google Tag Manager and GA4 for forms, calls, and booking buttons, and import conversions into Google Ads ([case study](projects/marketing/gtm-tracking.qmd))
+- Build recurring performance reports in Excel and GA4 against each client's business objectives, and maintain CRM records to support onboarding
+
+### Digital Marketing Consultant (Micro Internship)
+[Wellness Ranch Equine Assisted Therapy · Rancho Cucamonga, CA · August 2025 to May 2026]{.resume-meta}
+
+- Delivered a brand and community marketing strategy for a nonprofit client as part of a two person consulting team, including audience segmentation and an SEO audit in SEMrush ([case study](projects/marketing/wellness-ranch.qmd))
+- Co developed and presented a client facing recommendation deck and phased action plan to organizational leadership
+
+### Insurance Eligibility and Authorization Coordinator
+[Active Steps LLC · Garden Grove, CA · August 2023 to December 2025]{.resume-meta}
+
+- Maintained client databases and coordinated reporting for nearly 500 clients across 4 regional territories
+- Served as the communication link between 4 Service Coordinators and 3 Clinical Directors, resolving process issues and keeping documentation current
+
+### Recreation Leader, City Events
+[City of Lakewood · Lakewood, CA · August 2022 to December 2023]{.resume-meta}
+
+- Planned and ran the activities program for a city event serving close to 1,000 attendees, coordinating vendors, materials, and volunteers
+
+### Event Operations Staff
+[USC Athletics · Los Angeles, CA · January 2022 to May 2022]{.resume-meta}
+
+- Managed guest check in and press credentialing for NCAA Division I events
+:::
+
+## Education
+
+**Master of Science in Digital Marketing**, California State Polytechnic University, Pomona · August 2025 to present\
+[Coursework: AI in Marketing, Online Consumer Psychology, Marketing Research and Survey Methods, SQL and BigQuery, Statistical Analysis in R]{.small-muted}
+
+**Bachelor of Arts in Theater, Minor in Cinematic Arts**, University of Southern California · 2019 to 2022
+
+## Skills
+
+| Area | Tools and strengths |
+|:--|:--|
+| Client and account management | Client meetings, presentation decks, design team briefs, onboarding, CRM |
+| Marketing technology | Google Ads, Google Analytics 4, Google Tag Manager, Looker Studio, SEMrush, Excel |
+| Analytics | SQL, BigQuery, R, Python, Quarto, survey research, structural equation modeling |
+| Languages | Bilingual, English and Spanish |
+
+**Certifications:** Google Analytics · Google Ads · HubSpot Inbound Marketing · SEMrush SEO Toolkit · SEMrush Content Marketing · Excel Pivot Tables

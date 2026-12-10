@@ -1,0 +1,30 @@
+---
+title: "What Drives the Overall Rating? A Structural Equation Model"
+description: "A measurement model and structural model in lavaan that test how employees and operations shape members' overall rating."
+order: 3
+image: images/sem.png
+categories: [R, lavaan, SEM, CFA]
+---
+
+**Course:** IBM 6500, Cal Poly Pomona**Data:** Case 31 member survey**Reports:** [Measurement model](https://naran115.github.io/m13-measurement-model-case31/Naranjo,%20Aldo-M13-Measurement%20Model%20Case%2031.html) · [Structural model and hypotheses](https://naran115.github.io/m15-sem-hypothesis-case31/Naranjo,%20Aldo-M15-SEM%20Hypothesis%20Testing%20Case%2031.html)
+
+## The question
+
+Descriptive results showed members like the staff and rate the credit union well overall. The SEM asks the next question: does the employee experience raise the overall rating directly, or does it work through how well members think the credit union operates?
+
+## Approach
+
+1. **Measurement model (CFA).** Tested whether the employee proficiency and operational effectiveness items measure their constructs, checking loadings, reliability, convergent validity (AVE), and discriminant validity.
+2. **Structural model.** Combined the two latent constructs with single item questions (loan status, residence, overall rating) and estimated all paths at once in `lavaan`.
+3. **Effects.** Split direct, indirect, and total effects to see which path carries the relationship.
+
+## What I found
+
+- Members who see employees as proficient also see operations as effective, and that combined view goes with a higher overall rating.
+- Employee proficiency has **no direct link** to the overall rating once operations are in the model, so its influence runs through operations.
+- Members with a loan rate operations lower, and **prompt loan processing** is the operations item most tied to the overall rating.
+- The employee construct is strong and the operations construct is weak, so I flagged the operations paths as tentative and recommended better operations items for the next survey.
+
+## Why it matters
+
+For the board, the takeaway is practical: great staff are not enough on their own. Faster loan processing is the clearest lever for improving how members rate the credit union.

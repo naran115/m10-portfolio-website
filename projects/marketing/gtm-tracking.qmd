@@ -1,0 +1,25 @@
+---
+title: "Conversion Tracking That Clients Can Trust"
+description: "Setting up and auditing Google Tag Manager tracking so every form fill, call, and booking click is counted."
+order: 2
+image: images/gtm-tracking.png
+categories: [Google Tag Manager, GA4, Google Ads, Tracking]
+---
+
+**Role:** Account Executive (formerly PPC Analyst), Unbiazed LLC\
+**Accounts:** Local service businesses, schools, healthcare practices, and a tour operator
+
+## The problem
+
+Ad spend is only as good as the conversions it is optimized toward. On several accounts the leads that mattered most were not being counted: inquiry forms with no tag, booking buttons that left the site before anything fired, and a Google Ads tag that loaded on every page but failed because its ID was missing a prefix.
+
+## What I did
+
+- Built Google Tag Manager triggers for the actions each client actually cares about: inquiry and enrollment forms, separate forms for two campuses, and **Book Now** buttons that hand off to a third party booking site
+- Sent those events to GA4 and imported them into Google Ads as conversions, so bidding optimizes toward real leads
+- Audited broken setups with Tag Assistant preview and the browser console, then fixed and republished the container
+- Wrote short plain language notes for each client explaining what is now tracked and where to see it
+
+## Why it matters
+
+Accurate conversions change every decision downstream: which keywords get budget, which bid strategy works, and what goes in the monthly report. It is also where my role shifted from analyst to account executive, because explaining tracking clearly is what builds a client's trust in the numbers.

@@ -1,0 +1,23 @@
+---
+title: "From GA4 Events to a Looker Studio Dashboard"
+description: "Querying raw GA4 event data in BigQuery, building an analytics mart, and connecting it to Looker Studio."
+order: 6
+image: images/bigquery-looker.png
+categories: [BigQuery, SQL, GA4, Looker Studio]
+---
+
+**Course:** IBM 6500, Cal Poly Pomona**Reports:** [SQL pack](https://naran115.github.io/ga4-4-sql-pack/Naranjo,%20Aldo-GA4-4-SQL%20Pack.html) · [BigQuery and Looker Studio](https://naran115.github.io/m07-bigquery-looker-studio/Naranjo,%20Aldo-M07-BigQuery%20and%20Looker%20Studio.html)
+
+## Why this matters
+
+The GA4 interface answers common questions quickly, but agencies and in house teams increasingly need the raw event data: custom funnels, joins with CRM or ad spend, and reports that GA4's sampling and thresholds would hide.
+
+## What I built
+
+- **SQL pack:** queries against GA4's nested event schema in BigQuery, using `UNNEST` on event parameters to get sessions, users, engagement, traffic source, and conversion counts
+- **Analytics mart:** cleaned, flattened tables designed for reporting, so a dashboard does not have to query raw events every time
+- **Looker Studio dashboard:** connected to the mart, with filters a client could use without writing SQL
+
+## The skill behind it
+
+This is the same pipeline I would use to give a client one source of truth: GA4 for collection, BigQuery for shaping, and Looker Studio for the view they actually open every week.

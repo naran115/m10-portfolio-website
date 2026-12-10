@@ -1,0 +1,11 @@
+---
+title: "This Website's Traffic in GA4"
+description: "Measurement plan, tracking setup, and the first traffic data for this portfolio site."
+order: 5
+image: images/ga4-traffic.png
+categories: [GA4, Measurement Planning, SEO]
+---
+
+The full report lives on the Website Analytics page.
+
+[Open the traffic report →](../../traffic.qmd){.big-button}

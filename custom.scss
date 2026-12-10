@@ -82,7 +82,43 @@ a {
   &:hover { background: darken($brand-teal, 7%); text-decoration: none; }
 }
 
+.stat-card {
+  background: $brand-teal-lt;
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+  font-size: 0.95rem;
+  border-top: 5px solid $brand-teal;
+}
+.stat-number {
+  display: block;
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: $brand-teal;
+  line-height: 1.1;
+}
+.small-muted { font-size: 0.85rem; color: #607D7B; }
+
+.deck-frame {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  margin: 1rem 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+  iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+}
+
+.resume-section h3 { margin-bottom: 0.1rem; }
+.resume-meta { color: #607D7B; font-size: 0.92rem; margin-bottom: 0.4rem; }
+
 table thead th {
   background: $brand-teal;
   color: #fff;
 }
+
+// Page descriptions are for search engines and share cards; keep them out of the visible header
+#title-block-header .description,
+.quarto-title-meta-heading.description,
+.about-entity .about-description,
+.quarto-about-jolla .about-entity > .description { display: none; }

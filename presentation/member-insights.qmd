@@ -1,0 +1,218 @@
+---
+title: "What Our Members Are Telling Us"
+subtitle: "Three decisions from the 2026 member survey"
+author: "Aldo Naranjo"
+date: 2026-12-10
+date-format: "MMMM YYYY"
+description: "A Revealjs presentation by Aldo Naranjo that turns a 128 member credit union survey into three recommendations for the board."
+format:
+  revealjs:
+    theme: [default, deck.scss]
+    slide-number: c/t
+    progress: true
+    hash: true
+    transition: slide
+    background-transition: fade
+    footer: "Employees Federal Credit Union · Member Survey (n = 128)"
+    title-slide-attributes:
+      data-background-color: "#004D40"
+    embed-resources: false
+    menu: true
+    auto-stretch: false
+    preview-links: auto
+execute:
+  echo: false
+  warning: false
+---
+
+```{python}
+#| label: setup
+import pyreadstat, pandas as pd, matplotlib.pyplot as plt
+df, meta = pyreadstat.read_sav("../data/case31-efcu.sav")
+TEAL, TEAL_LT, DK, GREY, CORAL = "#00695C", "#80CBC4", "#004D40", "#CFD8DC", "#E4572E"
+plt.rcParams.update({"font.size": 15, "axes.spines.top": False, "axes.spines.right": False,
+                     "axes.spines.left": False, "figure.dpi": 150})
+def pct(s): return (s.value_counts(normalize=True).sort_index() * 100).round(1)
+```
+
+## Who we heard from
+
+:::: {.columns}
+::: {.column width="33%" .fragment}
+[128]{.big-stat}\
+[members returned the survey]{.stat-label}
+:::
+::: {.column width="33%" .fragment}
+[45%]{.big-stat}\
+[currently have a loan with us]{.stat-label}
+:::
+::: {.column width="33%" .fragment}
+[45%]{.big-stat}\
+[live near headquarters]{.stat-label}
+:::
+::::
+
+::: {.insight .fragment}
+The board asked three things: **How do members see us? Why do they borrow elsewhere? Do they know what we offer?**
+:::
+
+::: notes
+Set up the audience: this is for the board, so every slide ends in a decision.
+:::
+
+# Members love the people. {.divider background-color="#004D40"}
+
+They are less sure about the price.
+
+## Staff earn the top scores
+
+```{python}
+#| fig-width: 11
+#| fig-height: 3.1
+items = {"q3": "Courteous", "q4": "Helpful", "q5": "Professional", "q6": "Always available",
+         "q31": "Keeps info confidential", "q32": "Prompt with loans", "q33": "Meets my needs",
+         "q34": "Simple loan application", "q30": "Rates lower than others"}
+means = df[list(items)].mean().rename(index=items).sort_values()
+colors = [CORAL if k == "Rates lower than others" else (TEAL if v >= 4 else TEAL_LT) for k, v in means.items()]
+fig, ax = plt.subplots()
+ax.barh(means.index, means.values, color=colors)
+for i, v in enumerate(means.values): ax.text(v + 0.03, i, f"{v:.2f}", va="center")
+ax.axvline(3, color=GREY, ls="--"); ax.text(3.02, -0.9, "neutral", color="#78909C", fontsize=12)
+ax.set_xlim(1, 5); ax.set_xlabel("Average agreement (1 = strongly disagree, 5 = strongly agree)")
+plt.tight_layout(); plt.show()
+```
+
+::: {.insight .fragment}
+Every employee item averages **above 4 out of 5**. "Our rates are lower than other institutions" is the **only statement that sits at neutral**.
+:::
+
+## On price, most members simply shrug {auto-animate=true}
+
+```{python}
+#| fig-width: 11
+#| fig-height: 2.7
+labels = ["Strongly disagree", "Disagree", "Uncertain", "Agree", "Strongly agree"]
+p = pct(df["q30"]).reindex([1,2,3,4,5]).fillna(0)
+fig, ax = plt.subplots()
+bars = ax.bar(labels, p.values, color=[TEAL_LT, TEAL_LT, CORAL, TEAL, TEAL])
+for b, v in zip(bars, p.values): ax.text(b.get_x() + b.get_width()/2, v + 1, f"{v:.0f}%", ha="center")
+ax.set_yticks([]); ax.set_title("\"Our loan rates are lower than other institutions\"", fontsize=15, loc="left")
+plt.tight_layout(); plt.show()
+```
+
+[**46%** are uncertain. Only **30%** believe we beat other lenders.]{.fragment}
+
+## On price, most members simply shrug {auto-animate=true}
+
+:::: {.columns}
+::: {.column width="50%"}
+[70%]{.big-stat}\
+[call our **savings** rates "average"]{.stat-label}
+
+[55%]{.big-stat}\
+[call our **loan** rates "average"]{.stat-label}
+:::
+::: {.column width="50%"}
+::: {.insight}
+Rates are not why people join, and they give no reason to borrow here instead of a bank.
+
+If our rates really are competitive, **members do not know it**. That is a messaging problem, and it is the cheapest one to fix.
+:::
+:::
+::::
+
+# They know our loans. {.divider background-color="#004D40"}
+
+They just don't use them.
+
+## Awareness is high, use is low
+
+```{python}
+#| fig-width: 11.5
+#| fig-height: 3.8
+names = {"q26":"Line of credit","q19":"New car loans","q18":"Signature loans","q20":"Late model car loans",
+         "q17":"Mastercard","q21":"Older car loans","q16":"IRA","q22":"Household goods loans",
+         "q23":"Recreational loans","q24":"Share secured loan","q25":"IRA loans"}
+rows = []
+for q, n in names.items():
+    s = df[q].value_counts(normalize=True) * 100
+    rows.append((n, s.get(1, 0), s.get(2, 0), s.get(3, 0)))
+t = pd.DataFrame(rows, columns=["svc", "used", "aware", "unaware"]).iloc[::-1]
+fig, ax = plt.subplots()
+ax.barh(t.svc, t.used, color=TEAL, label="Aware and have used")
+ax.barh(t.svc, t.aware, left=t.used, color=TEAL_LT, label="Aware, never used")
+ax.barh(t.svc, t.unaware, left=t.used + t.aware, color=GREY, label="Unaware")
+ax.set_xlabel("% of members"); ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, frameon=False)
+plt.tight_layout(); plt.show()
+```
+
+::: {.insight .fragment}
+For most loan products, the biggest group is **"aware, but never used."** The job is converting interest, not announcing that loans exist.
+:::
+
+# Operations run well. {.divider background-color="#004D40"}
+
+Two small fixes would make them better.
+
+## The overall grade is strong {.smaller}
+
+:::: {.columns}
+::: {.column width="45%"}
+```{python}
+#| fig-width: 5
+#| fig-height: 3.8
+o = df["q37"].value_counts().reindex([1,2,3,4,5]).fillna(0)
+fig, ax = plt.subplots()
+ax.pie([o[1]+o[2], o[3], o[4]+o[5]], colors=[TEAL, TEAL_LT, CORAL], startangle=90,
+       wedgeprops=dict(width=0.38), labels=None)
+ax.text(0, 0, f"{(o[1]+o[2])/o.sum()*100:.0f}%", ha="center", va="center", fontsize=40, fontweight="bold", color=DK)
+plt.tight_layout(); plt.show()
+```
+[rate management **good or excellent**]{.stat-label}
+:::
+::: {.column width="55%"}
+::: {.incremental}
+- **Statements:** 95% call them accurate and 98% find them easy to read
+- **But 23%** say statements do not come often enough
+- **Privacy:** 78% trust staff with their information, yet **30%** of those who answered said "no" when asked if their account information is kept confidential
+- **Loans:** prompt processing is the operations item most tied to the overall rating
+:::
+:::
+::::
+
+## Three decisions for the board
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.decision .fragment}
+### 1. Show the rates
+Publish a side by side rate comparison on the website, in branches, and in statements. Nearly half of members cannot judge our rates today.
+:::
+:::
+::: {.column width="33%"}
+::: {.decision .fragment}
+### 2. Convert the aware
+Target "aware but never used" members with preapproved car loan and line of credit offers when they open a statement or log in.
+:::
+:::
+::: {.column width="33%"}
+::: {.decision .fragment}
+### 3. Fix two friction points
+Offer monthly or online statements, and add a short privacy explainer to account materials. Keep loan decisions fast.
+:::
+:::
+::::
+
+::: {.fragment .insight style="margin-top: 0.8em"}
+**Next survey:** add the reasons members joined and why they borrowed elsewhere. Those questions were asked but are missing from this data file.
+:::
+
+::: notes
+Close on action. Each decision maps to one finding: price perception, awareness gap, operations soft spots.
+:::
+
+## Thank you {.divider background-color="#004D40"}
+
+[Aldo Naranjo · [Portfolio](https://naran115.github.io/m10-portfolio-website/) · [LinkedIn](https://www.linkedin.com/in/aldonaranjo)]{style="color:#E0F2F1"}
+
+[Analysis in Python with pandas and matplotlib · Built with Quarto Revealjs · Full statistical reports in the [Case 31 series](../projects/analytics/case31-series.html)]{style="color:#B2DFDB; font-size:0.6em"}
