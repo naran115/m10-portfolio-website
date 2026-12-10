@@ -69,7 +69,26 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<!-- GA4 tag goes here once the Measurement ID is ready -->
+<!-- Google tag (gtag.js) for GA4 -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-0EDGXZ1L72"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0EDGXZ1L72');
+
+  // Key events: resume downloads and presentation opens
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (/Aldo_Naranjo_Resume\.pdf/i.test(href)) {
+      gtag('event', 'resume_download', { link_url: href, page_title: document.title });
+    } else if (/member-insights\.html/i.test(href)) {
+      gtag('event', 'deck_open', { link_url: href, page_title: document.title });
+    }
+  });
+</script>
 
 
 <meta property="og:title" content="From GA4 Events to a Looker Studio Dashboard – Aldo Naranjo">
