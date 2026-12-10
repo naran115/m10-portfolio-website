@@ -16,6 +16,7 @@ project:
     - projects/analytics/*.qmd
   resources:
     - files/
+    - fonts/
     - robots.txt
 
 website:
@@ -67,8 +68,10 @@ format:
   html:
     theme:
       light: [cosmo, custom.scss]
+    css: fonts.css
     toc: true
     toc-title: "On this page"
+    title-block-banner: true
     code-copy: true
     code-fold: show
     highlight-style: github

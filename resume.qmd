@@ -1,62 +1,119 @@
 ---
 title: "Resume"
-subtitle: "Account Executive · Digital Marketing · Bilingual English and Spanish"
-description: "Resume of Aldo Naranjo: Account Executive at Unbiazed LLC, MS Digital Marketing candidate at Cal Poly Pomona, with experience in Google Ads, GA4, Google Tag Manager, and client management."
+subtitle: "ACCOUNT EXECUTIVE · DIGITAL MARKETING · PAID SEARCH + ANALYTICS"
+description: "Resume of Aldo Naranjo: Account Executive at Unbiazed LLC, MS Digital Marketing candidate at Cal Poly Pomona, with experience in client management, Google Ads, GA4, and Google Tag Manager."
+toc: false
 ---
 
-[Download PDF](files/Aldo_Naranjo_Resume.pdf){.big-button download="Aldo_Naranjo_Resume.pdf"}
-
-Digital marketing account executive completing an MS in Digital Marketing, with a PPC analyst background that grounds client conversations in real performance data. I lead client meetings and presentations, guide website and landing page work with the design team, and manage paid search, conversion tracking, and reporting across 15 accounts.
-
-## Experience
-
-::: {.resume-section}
-### Account Executive (role grew from PPC Analyst)
-[Unbiazed LLC · Brea, CA · February 2026 to present]{.resume-meta}
-
-- Lead client meetings across 15 accounts and build the presentation decks for them, reviewing performance, explaining results in plain language, and agreeing on next steps
-- Brief the design team on new website and landing pages, walking them through layout, content, and reference examples so each build matches the client's goals
-- Manage Google Ads campaigns, including a bidding strategy rebuild that roughly tripled monthly leads for a lead generation account ([case study](projects/marketing/google-ads.qmd))
-- Configure conversion tracking in Google Tag Manager and GA4 for forms, calls, and booking buttons, and import conversions into Google Ads ([case study](projects/marketing/gtm-tracking.qmd))
-- Build recurring performance reports in Excel and GA4 against each client's business objectives, and maintain CRM records to support onboarding
-
-### Digital Marketing Consultant (Micro Internship)
-[Wellness Ranch Equine Assisted Therapy · Rancho Cucamonga, CA · August 2025 to May 2026]{.resume-meta}
-
-- Delivered a brand and community marketing strategy for a nonprofit client as part of a two person consulting team, including audience segmentation and an SEO audit in SEMrush ([case study](projects/marketing/wellness-ranch.qmd))
-- Co developed and presented a client facing recommendation deck and phased action plan to organizational leadership
-
-### Insurance Eligibility and Authorization Coordinator
-[Active Steps LLC · Garden Grove, CA · August 2023 to December 2025]{.resume-meta}
-
-- Maintained client databases and coordinated reporting for nearly 500 clients across 4 regional territories
-- Served as the communication link between 4 Service Coordinators and 3 Clinical Directors, resolving process issues and keeping documentation current
-
-### Recreation Leader, City Events
-[City of Lakewood · Lakewood, CA · August 2022 to December 2023]{.resume-meta}
-
-- Planned and ran the activities program for a city event serving close to 1,000 attendees, coordinating vendors, materials, and volunteers
-
-### Event Operations Staff
-[USC Athletics · Los Angeles, CA · January 2022 to May 2022]{.resume-meta}
-
-- Managed guest check in and press credentialing for NCAA Division I events
+::: {.resume-head}
+::: {.resume-summary}
+Account executive with a PPC analyst background, so every client conversation is grounded in real performance data. I lead client meetings, build the decks behind them, guide website work with our design team, and manage paid search, tracking, and reporting across 15 accounts.
 :::
 
+[Download PDF](files/Aldo_Naranjo_Resume.pdf){.big-button download="Aldo_Naranjo_Resume.pdf"}
+:::
+
+::: {.grid}
+::: {.g-col-12 .g-col-lg-8}
+## Experience
+
+::: {.timeline}
+::: {.tl-item .now}
+### Account Executive
+::: {.tl-meta}
+Unbiazed LLC · Brea, CA · role grew from PPC Analyst [FEB 2026 → NOW]{.tl-date}
+:::
+- Lead client meetings across 15 accounts and build the presentation decks for them, reviewing results in plain language and agreeing on next steps
+- Brief the design team on new website and landing pages, walking through layout, content, and reference examples so each build fits the client's goals
+- Rebuilt a lead generation account's Google Ads bidding strategy, roughly tripling monthly leads ([case study](projects/marketing/google-ads.qmd))
+- Set up conversion tracking in Google Tag Manager and GA4 for forms, calls, and booking buttons ([case study](projects/marketing/gtm-tracking.qmd))
+- Produce recurring performance reports in Excel and GA4 against each client's goals, and keep CRM records current
+:::
+
+::: {.tl-item}
+### Digital Marketing Consultant
+::: {.tl-meta}
+Wellness Ranch Equine Assisted Therapy · Micro internship [AUG 2025 → MAY 2026]{.tl-date}
+:::
+- Built a brand and community marketing strategy for a nonprofit with a two person team, reframing the goal from patient acquisition to donor funding ([case study](projects/marketing/wellness-ranch.qmd))
+- Ran an SEO audit in SEMrush and presented a phased action plan to leadership
+:::
+
+::: {.tl-item}
+### Insurance Eligibility and Authorization Coordinator
+::: {.tl-meta}
+Active Steps LLC · Garden Grove, CA [AUG 2023 → DEC 2025]{.tl-date}
+:::
+- Maintained records and reporting for nearly 500 clients across 4 regional territories
+- Connected 4 Service Coordinators and 3 Clinical Directors, resolving process issues and keeping documentation current
+:::
+
+::: {.tl-item}
+### Recreation Leader, City Events
+::: {.tl-meta}
+City of Lakewood [AUG 2022 → DEC 2023]{.tl-date}
+:::
+- Planned and ran the activities program for a city event of close to 1,000 attendees, coordinating vendors and volunteers
+:::
+
+::: {.tl-item}
+### Event Operations Staff
+::: {.tl-meta}
+USC Athletics [JAN 2022 → MAY 2022]{.tl-date}
+:::
+- Managed guest check in and press credentialing for NCAA Division I events
+:::
+:::
+
+## Selected projects
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .hover-card}
+[Brand campaign]{.eyebrow}
+
+**[The Second Feature · AMC Theatres](projects/marketing/amc-second-feature.qmd)**\
+An in app trailer reel vote and four step reward path that sends blockbuster audiences to smaller films.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+[Analytics]{.eyebrow}
+
+**[Member Insights · credit union survey](presentation.qmd)**\
+Survey analysis and a structural equation model in R, presented as a Revealjs deck.
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-lg-4}
 ## Education
 
-**Master of Science in Digital Marketing**, California State Polytechnic University, Pomona · August 2025 to present\
-[Coursework: AI in Marketing, Online Consumer Psychology, Marketing Research and Survey Methods, SQL and BigQuery, Statistical Analysis in R]{.small-muted}
+::: {.hover-card}
+**MS, Digital Marketing**\
+Cal Poly Pomona · Aug 2025 to present\
+[AI in Marketing · Consumer Psychology · Marketing Research · SQL and BigQuery · Statistics in R]{.small-muted}
+:::
 
-**Bachelor of Arts in Theater, Minor in Cinematic Arts**, University of Southern California · 2019 to 2022
+::: {.hover-card style="margin-top:0.8rem"}
+**BA, Theater · Minor, Cinematic Arts**\
+University of Southern California · 2019 to 2022
+:::
 
 ## Skills
 
-| Area | Tools and strengths |
-|:--|:--|
-| Client and account management | Client meetings, presentation decks, design team briefs, onboarding, CRM |
-| Marketing technology | Google Ads, Google Analytics 4, Google Tag Manager, Looker Studio, SEMrush, Excel |
-| Analytics | SQL, BigQuery, R, Python, Quarto, survey research, structural equation modeling |
-| Languages | Bilingual, English and Spanish |
+[Client]{.eyebrow}\
+[Client meetings]{.skill-pill} [Presentation decks]{.skill-pill} [Design team briefs]{.skill-pill} [Onboarding]{.skill-pill} [CRM]{.skill-pill}
 
-**Certifications:** Google Analytics · Google Ads · HubSpot Inbound Marketing · SEMrush SEO Toolkit · SEMrush Content Marketing · Excel Pivot Tables
+[Marketing tech]{.eyebrow}\
+[Google Ads]{.skill-pill} [GA4]{.skill-pill} [Google Tag Manager]{.skill-pill} [Looker Studio]{.skill-pill} [SEMrush]{.skill-pill} [Meta Ads]{.skill-pill} [Excel]{.skill-pill}
+
+[Analytics]{.eyebrow}\
+[SQL]{.skill-pill} [BigQuery]{.skill-pill} [R]{.skill-pill} [Python]{.skill-pill} [Quarto]{.skill-pill} [Survey research]{.skill-pill} [SEM]{.skill-pill}
+
+## Certifications
+
+Google Analytics · Google Ads · HubSpot Inbound Marketing · SEMrush SEO Toolkit · SEMrush Content Marketing · Excel Pivot Tables
+
+## Languages
+
+English and Spanish (bilingual)
+:::
+:::

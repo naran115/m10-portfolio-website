@@ -1,35 +1,36 @@
 ---
-title: "Aldo Naranjo"
-subtitle: "Digital marketing account executive · Paid search · Marketing analytics"
-description: "Portfolio of Aldo Naranjo, a digital marketing account executive in Southern California and MS Digital Marketing candidate at Cal Poly Pomona."
-image: images/aldo-headshot.jpg
+pagetitle: "Aldo Naranjo | Digital Marketing Account Executive"
+description: "Portfolio of Aldo Naranjo, a digital marketing account executive in Southern California and MS Digital Marketing candidate at Cal Poly Pomona. Paid search, conversion tracking, GA4, and marketing analytics."
+image: images/og-card.png
 toc: false
-about:
-  template: jolla
-  image-shape: rounded
-  image-width: 14em
-  links:
-    - icon: file-earmark-person
-      text: Resume
-      href: resume.qmd
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/aldonaranjo
-    - icon: github
-      text: GitHub
-      href: https://github.com/naran115
-    - icon: envelope
-      text: Email
-      href: mailto:aldonaranjo.1018@gmail.com
+title-block-banner: false
 ---
 
-I'm an Account Executive at Unbiazed, a digital marketing agency in Brea, CA, and a graduate student in Cal Poly Pomona's MS in Digital Marketing program. My role grew out of PPC Analyst work, so I came into account management knowing the Google Ads, tracking, and reporting side of every account. Today I run client meetings, build the decks for them, and walk our design team through new website pages before they go live. I'm based in the Cerritos and Lakewood area and I'm bilingual in English and Spanish.
+::: {.hero}
+```{=html}
+<img src="images/aldo-headshot.jpg" alt="Aldo Naranjo" class="hero-photo">
+```
 
-My path into marketing started in theater at USC. That training still shows up in how I work with clients: I listen for what they actually need, I think about the audience before the channel, and I explain the numbers in plain language.
+::: {}
+# Aldo Naranjo {.unnumbered .unlisted}
+
+[Account Executive · Digital Marketing · Paid Search + Analytics]{.hero-role}
+
+I'm an Account Executive at Unbiazed, a digital marketing agency in Brea, CA, and a graduate student in Cal Poly Pomona's MS in Digital Marketing program. I run client meetings, build the decks behind them, and back every recommendation with real performance data.
+
+[See my work →](#explore){.big-button} [Resume](resume.qmd){.ghost-button}
+:::
+:::
 
 ::: {.teal-callout}
-**Who this site is for.** Hiring managers and recruiters looking for someone who can own client relationships in digital marketing and back up every recommendation with data. Each project below shows the problem, what I did, and the result.
+**Who this site is for.** Hiring managers and recruiters looking for someone who can own client relationships in digital marketing and back up every recommendation with data. Each project shows the problem, what I did, and the result.
 :::
+
+## About me
+
+My role grew out of PPC Analyst work, so I came into account management knowing the Google Ads, tracking, and reporting side of every account. Today I lead client meetings, create the presentation decks for them, and walk our design team through new website pages before they go live. I'm based in the Cerritos and Lakewood area and I'm bilingual in English and Spanish.
+
+My path into marketing started in theater at USC. That training still shows up in how I work with clients: I listen for what they actually need, I think about the audience before the channel, and I explain the numbers in plain language.
 
 ## Highlights
 
@@ -43,49 +44,57 @@ Monthly leads after rebuilding a Google Ads account's bidding strategy
 Client accounts supported across paid search, tracking, and reporting
 :::
 ::: {.g-col-12 .g-col-md-4 .stat-card}
-[500]{.stat-number}
-Clients whose records and reporting I coordinated in a prior coordinator role
+[4 films]{.stat-number}
+per run in my AMC spec campaign, with a reward that grows on every return visit
 :::
 :::
 
 ## Skills
 
-[Client relationship management]{.skill-pill} [Google Ads]{.skill-pill} [Google Analytics 4]{.skill-pill} [Google Tag Manager]{.skill-pill} [SEMrush and SEO]{.skill-pill} [Client reporting]{.skill-pill} [SQL and BigQuery]{.skill-pill} [Looker Studio]{.skill-pill} [R and Quarto]{.skill-pill} [Survey research and SEM]{.skill-pill} [Excel]{.skill-pill} [Bilingual English and Spanish]{.skill-pill}
+[Client meetings and decks]{.skill-pill} [Design team briefs]{.skill-pill} [Google Ads]{.skill-pill} [Meta Ads]{.skill-pill} [Google Analytics 4]{.skill-pill} [Google Tag Manager]{.skill-pill} [Looker Studio]{.skill-pill} [SEMrush and SEO]{.skill-pill} [SQL and BigQuery]{.skill-pill} [R and Quarto]{.skill-pill} [Survey research and SEM]{.skill-pill} [Bilingual English and Spanish]{.skill-pill}
 
-**Certifications:** Google Analytics, Google Ads, HubSpot Inbound Marketing, SEMrush SEO Toolkit, SEMrush Content Marketing, Email Marketing, Digital Marketing, Digital Advertising Strategy, and Excel Pivot Tables.
+**Certifications:** Google Analytics, Google Ads, HubSpot Inbound Marketing, SEMrush SEO Toolkit, SEMrush Content Marketing, and Excel Pivot Tables.
 
 ## Education
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6 .hover-card}
-**MS in Digital Marketing**\
-Cal Poly Pomona\
+[Graduate]{.eyebrow}
+
+**MS in Digital Marketing**, Cal Poly Pomona\
 Aug 2025 to present\
 [AI in Marketing · Consumer Psychology · Marketing Research · SQL and Analytics · Statistics in R]{.small-muted}
 :::
 ::: {.g-col-12 .g-col-md-6 .hover-card}
-**BA in Theater, Minor in Cinematic Arts**\
-University of Southern California\
+[Undergraduate]{.eyebrow}
+
+**BA in Theater, Minor in Cinematic Arts**, University of Southern California\
 2019 to 2022
 :::
 :::
 
-## Explore my work
+## Explore my work {#explore}
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-4 .hover-card}
+[01]{.eyebrow}
+
 #### Digital Marketing
-Paid search turnarounds, conversion tracking, nonprofit strategy, and events.
+The AMC Second Feature campaign, a paid search turnaround, conversion tracking, and nonprofit strategy.
 
 [See projects →](digital-marketing.qmd){.big-button}
 :::
 ::: {.g-col-12 .g-col-md-4 .hover-card}
+[02]{.eyebrow}
+
 #### Marketing Analytics
 Survey analysis, structural equation modeling, SQL, BigQuery, and dashboards.
 
 [See projects →](analytics.qmd){.big-button}
 :::
 ::: {.g-col-12 .g-col-md-4 .hover-card}
+[03]{.eyebrow}
+
 #### Member Insights Deck
 A Revealjs presentation that turns a credit union survey into three decisions.
 

@@ -1,31 +1,66 @@
 ---
 title: "Wellness Ranch: Digital Strategy for a Nonprofit"
-description: "A brand positioning framework, segmented email plan, and SEO audit for an equine assisted therapy nonprofit."
+subtitle: "NONPROFIT STRATEGY · BRAND POSITIONING · SEO"
+description: "A digital marketing plan and SEO strategy for an equine assisted therapy nonprofit, built around the insight that its real constraint is donor funding, not patients."
 order: 3
 image: images/wellness-ranch.png
-categories: [Strategy, SEO, Email, Nonprofit]
+categories: [Strategy, Brand Positioning, SEO, Nonprofit]
 ---
 
-**Role:** Digital Marketing Consultant, Cal Poly Pomona paid micro internship (two person team)\
-**Timeline:** Aug 2025 to May 2026
+::: {.teal-callout}
+**The insight:** Wellness Ranch did not have a patient problem. It had a donor problem. And in a moment when AI mental health apps are everywhere, its strongest story is the one thing an app cannot offer: real connection, between people and with horses.
+:::
+
+**Client:** Wellness Ranch Equine Assisted Therapy, Rancho Cucamonga, CA\
+**Program:** Cal Poly Pomona paid micro internship, August 2025 to May 2026\
+**Deliverables:** A digital marketing plan (two person team) and an on page SEO strategy report (six person team)
 
 ## The challenge
 
-Wellness Ranch offers equine assisted therapy. The work showed that the real bottleneck wasn't finding clients, it was finding donors to fund the service.
+Wellness Ranch offers equine assisted therapy. The original brief was about reaching more clients, but the research pointed somewhere else. Demand for the service was there. What limited how many people the ranch could serve was funding, so every marketing recommendation had to help win and keep donors.
+
+## Positioning
+
+We framed the brand around **person to person therapy** at a time when more people are being offered chatbot and app based mental health tools. That gives donors a clear reason to fund the ranch: their money pays for human and animal connection that technology cannot replace.
 
 ## What I delivered
 
-- A digital marketing strategy with market segmentation, a SWOT analysis, and integrated channel recommendations
-- A brand positioning framework built around the person to person nature of the therapy
-- A segmented email strategy for donors, current clients, and prospective clients
-- SEMrush SEO work: keyword research, on page recommendations, and tracking
-- A client presentation with a phased action plan
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .hover-card}
+[Plan]{.eyebrow}
+
+#### Digital marketing plan
+Market segmentation, a SWOT analysis, the brand positioning framework, and integrated channel recommendations with a paid search budget built on an estimated **$2.12** cost per click.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+[Email]{.eyebrow}
+
+#### Segmented email strategy
+Separate tracks for donors, current clients, and prospective clients, each with its own message and call to action.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+[SEO]{.eyebrow}
+
+#### On page SEO strategy
+SEMrush keyword research, an audit of the current site, and page by page recommendations.
+:::
+::: {.g-col-12 .g-col-md-6 .hover-card}
+[Presentation]{.eyebrow}
+
+#### Client presentation
+A recommendation deck and phased action plan presented to the organization's leadership, which was well received.
+:::
+:::
 
 ## Key numbers from the SEO audit
 
-| Measure | Finding |
-|:--|:--|
-| Site health | 87%, with 0 critical errors |
-| Mobile vs. desktop performance | 65 vs. 92 |
-| Homepage word count | 169 vs. about 920 for competitors |
-| Images missing alt text | 25 of 97 |
+| Measure | Finding | What it means |
+|:--|:--|:--|
+| Site health | 87%, with 0 critical errors | A solid technical base to build on |
+| Mobile vs. desktop performance | 65 vs. 92 | Most visitors are on phones, so mobile speed is the first fix |
+| Homepage word count | 169 vs. about 920 for competitors | Too little content for Google to understand the services |
+| Images missing alt text | 25 of 97 | An easy accessibility and SEO win |
+
+## What this project shows
+
+The most useful thing I did was question the brief. Reframing the goal from patients to donors changed the audience, the message, and the channels, which is the same kind of conversation I now have with clients when the numbers point somewhere other than where they expected.

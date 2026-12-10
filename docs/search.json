@@ -112,32 +112,235 @@
     "text": "The result\nMonthly leads roughly tripled. The lesson: automated bidding needs data first, so sometimes the fastest route to more conversions is to stop optimizing for them for a while."
   },
   {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
+    "objectID": "css-scss.html",
+    "href": "css-scss.html",
+    "title": "Styling a Quarto Website with CSS/SCSS",
     "section": "",
-    "text": "Download PDF\nDigital marketing account executive completing an MS in Digital Marketing, with a PPC analyst background that grounds client conversations in real performance data. I lead client meetings and presentations, guide website and landing page work with the design team, and manage paid search, conversion tracking, and reporting across 15 accounts."
+    "text": "Quarto sites look clean out of the box, but every default site looks a lot like every other one. For a portfolio, the visual identity is part of the message. This site uses the same dark teal, black, and charcoal palette as my resume, so a hiring manager who sees both gets one consistent brand.\nQuarto gives three levels of control, from easiest to most powerful:\n\n\n\n\n\n\n\n\nLevel\nWhat you change\nExample\n\n\n\n\nBuilt in theme\nPick one of 25 Bootswatch themes in _quarto.yml\ntheme: cosmo\n\n\nCSS\nAdd plain style rules on top of a theme\nh2 { color: teal; }\n\n\nSCSS\nChange the theme’s own variables, then add rules\n$primary: #00695C;"
   },
   {
-    "objectID": "resume.html#experience",
-    "href": "resume.html#experience",
-    "title": "Resume",
-    "section": "Experience",
-    "text": "Experience\n\n\nAccount Executive (role grew from PPC Analyst)\nUnbiazed LLC · Brea, CA · February 2026 to present\n\nLead client meetings across 15 accounts and build the presentation decks for them, reviewing performance, explaining results in plain language, and agreeing on next steps\nBrief the design team on new website and landing pages, walking them through layout, content, and reference examples so each build matches the client’s goals\nManage Google Ads campaigns, including a bidding strategy rebuild that roughly tripled monthly leads for a lead generation account (case study)\nConfigure conversion tracking in Google Tag Manager and GA4 for forms, calls, and booking buttons, and import conversions into Google Ads (case study)\nBuild recurring performance reports in Excel and GA4 against each client’s business objectives, and maintain CRM records to support onboarding\n\n\n\nDigital Marketing Consultant (Micro Internship)\nWellness Ranch Equine Assisted Therapy · Rancho Cucamonga, CA · August 2025 to May 2026\n\nDelivered a brand and community marketing strategy for a nonprofit client as part of a two person consulting team, including audience segmentation and an SEO audit in SEMrush (case study)\nCo developed and presented a client facing recommendation deck and phased action plan to organizational leadership\n\n\n\nInsurance Eligibility and Authorization Coordinator\nActive Steps LLC · Garden Grove, CA · August 2023 to December 2025\n\nMaintained client databases and coordinated reporting for nearly 500 clients across 4 regional territories\nServed as the communication link between 4 Service Coordinators and 3 Clinical Directors, resolving process issues and keeping documentation current\n\n\n\nRecreation Leader, City Events\nCity of Lakewood · Lakewood, CA · August 2022 to December 2023\n\nPlanned and ran the activities program for a city event serving close to 1,000 attendees, coordinating vendors, materials, and volunteers\n\n\n\nEvent Operations Staff\nUSC Athletics · Los Angeles, CA · January 2022 to May 2022\n\nManaged guest check in and press credentialing for NCAA Division I events"
+    "objectID": "css-scss.html#why-style-a-quarto-site-at-all",
+    "href": "css-scss.html#why-style-a-quarto-site-at-all",
+    "title": "Styling a Quarto Website with CSS/SCSS",
+    "section": "",
+    "text": "Quarto sites look clean out of the box, but every default site looks a lot like every other one. For a portfolio, the visual identity is part of the message. This site uses the same dark teal, black, and charcoal palette as my resume, so a hiring manager who sees both gets one consistent brand.\nQuarto gives three levels of control, from easiest to most powerful:\n\n\n\n\n\n\n\n\nLevel\nWhat you change\nExample\n\n\n\n\nBuilt in theme\nPick one of 25 Bootswatch themes in _quarto.yml\ntheme: cosmo\n\n\nCSS\nAdd plain style rules on top of a theme\nh2 { color: teal; }\n\n\nSCSS\nChange the theme’s own variables, then add rules\n$primary: #00695C;"
   },
   {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Resume",
-    "section": "Education",
-    "text": "Education\nMaster of Science in Digital Marketing, California State Polytechnic University, Pomona · August 2025 to present\nCoursework: AI in Marketing, Online Consumer Psychology, Marketing Research and Survey Methods, SQL and BigQuery, Statistical Analysis in R\nBachelor of Arts in Theater, Minor in Cinematic Arts, University of Southern California · 2019 to 2022"
+    "objectID": "css-scss.html#css-vs.-scss-in-plain-terms",
+    "href": "css-scss.html#css-vs.-scss-in-plain-terms",
+    "title": "Styling a Quarto Website with CSS/SCSS",
+    "section": "CSS vs. SCSS in plain terms",
+    "text": "CSS vs. SCSS in plain terms\nCSS is the language browsers use to style a page. Each rule names an element and says how it should look.\nSCSS (Sass) is CSS with extra tools. The two that matter most for Quarto:\n\nVariables. Define a color once as $brand-teal and reuse it everywhere. Change it in one place and the whole site updates.\nNesting. Write a hover style inside the rule it belongs to instead of repeating the selector.\n\nQuarto themes are built on Bootstrap, which is written in SCSS. That’s why an SCSS file can do more than a CSS file: it can change the theme’s settings before the theme is built, instead of overriding it afterward."
   },
   {
-    "objectID": "resume.html#skills",
-    "href": "resume.html#skills",
-    "title": "Resume",
+    "objectID": "css-scss.html#step-1-connect-the-scss-file",
+    "href": "css-scss.html#step-1-connect-the-scss-file",
+    "title": "Styling a Quarto Website with CSS/SCSS",
+    "section": "Step 1: Connect the SCSS file",
+    "text": "Step 1: Connect the SCSS file\nThe theme is set in _quarto.yml. Listing two items layers my file on top of the Cosmo theme:\n\n\n_quarto.yml\n\nformat:\n  html:\n    theme:\n      light: [cosmo, custom.scss]"
+  },
+  {
+    "objectID": "css-scss.html#step-2-the-two-sections-of-an-scss-file",
+    "href": "css-scss.html#step-2-the-two-sections-of-an-scss-file",
+    "title": "Styling a Quarto Website with CSS/SCSS",
+    "section": "Step 2: The two sections of an SCSS file",
+    "text": "Step 2: The two sections of an SCSS file\nQuarto looks for two special comments in the file. Everything under scss:defaults changes theme variables. Everything under scss:rules adds new styles after the theme is built.\n\n\ncustom.scss (defaults)\n\n/*-- scss:defaults --*/\n$brand-teal:     #00695C;\n$brand-teal-lt:  #E0F2F1;\n$brand-black:    #111111;\n$brand-charcoal: #333333;\n\n$primary:        $brand-teal;      // buttons, links, highlights\n$body-color:     $brand-charcoal;  // paragraph text\n$headings-color: $brand-black;     // h1 to h6\n$link-color:     $brand-teal;\n$font-size-root: 17px;\n$footer-bg:      $brand-teal-lt;\n\nSetting $primary alone recolors buttons, links, active navbar items, and focus outlines across every page, because Bootstrap uses that one variable everywhere."
+  },
+  {
+    "objectID": "css-scss.html#step-3-custom-rules-and-reusable-classes",
+    "href": "css-scss.html#step-3-custom-rules-and-reusable-classes",
+    "title": "Styling a Quarto Website with CSS/SCSS",
+    "section": "Step 3: Custom rules and reusable classes",
+    "text": "Step 3: Custom rules and reusable classes\nThe rules section adds styles Bootstrap doesn’t have. Here’s the class behind the skill tags on my home page, followed by the card hover effect:\n\n\ncustom.scss (rules)\n\n/*-- scss:rules --*/\n.skill-pill {\n  display: inline-block;\n  background: $brand-teal-lt;\n  color: $brand-teal;\n  border: 1px solid rgba($brand-teal, 0.35);\n  border-radius: 999px;\n  padding: 0.2rem 0.8rem;\n  font-weight: 600;\n}\n\n.hover-card {\n  border: 1px solid #dfe5e4;\n  border-radius: 10px;\n  transition: transform 0.15s ease, box-shadow 0.15s ease;\n  &:hover {                       // nesting: applies to .hover-card:hover\n    transform: translateY(-3px);\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);\n  }\n}"
+  },
+  {
+    "objectID": "css-scss.html#step-4-use-the-classes-in-a-page",
+    "href": "css-scss.html#step-4-use-the-classes-in-a-page",
+    "title": "Styling a Quarto Website with CSS/SCSS",
+    "section": "Step 4: Use the classes in a page",
+    "text": "Step 4: Use the classes in a page\nOnce a class exists, any page can use it with Quarto’s bracket and div syntax. No HTML needed.\n\nWhat I typeWhat you see\n\n\n[Google Ads]{.skill-pill} [SEMrush]{.skill-pill}\n\n::: {.teal-callout}\n**Tip:** this box is styled by a class in custom.scss.\n:::\n\n::: {.hover-card}\nHover over me.\n:::\n\n\nGoogle Ads SEMrush\n\nTip: this box is styled by a class in custom.scss.\n\n\nHover over me."
+  },
+  {
+    "objectID": "css-scss.html#what-id-tell-someone-starting-out",
+    "href": "css-scss.html#what-id-tell-someone-starting-out",
+    "title": "Styling a Quarto Website with CSS/SCSS",
+    "section": "What I’d tell someone starting out",
+    "text": "What I’d tell someone starting out\n\n\n\n\n\n\nPractical tips\n\n\n\n\nStart with a built in theme and only change what bothers you. Most of this site’s look comes from five variables.\nPut colors in variables first. Retyping hex codes leads to slightly different teals on different pages.\nUse the browser’s Inspect tool (right click any element) to find the class name you need to target.\nKeep one SCSS file for the whole site and link it in _quarto.yml, so every page stays consistent."
+  },
+  {
+    "objectID": "dashboard-portal.html",
+    "href": "dashboard-portal.html",
+    "title": "CEP Dashboard",
+    "section": "",
+    "text": "This page is the entry point to my Quarto dashboard. It’s built for my MSDM Culminating Experience Project (CEP), where my part of the work focuses on where Cal Poly Pomona’s Collins College of Hospitality Management loses prospective students between applying and enrolling, and which factors most influence the decision to enroll. Part of that work is a survey of current students.\nThe client data isn’t available yet, so this version uses Case 31, a credit union member survey with 128 respondents. It’s the same kind of data I’ll be reporting on for the CEP: rating scales, yes or no questions, and group comparisons. That makes it a good stand in for building the layout and charts now.\nOpen the full dashboard →"
+  },
+  {
+    "objectID": "dashboard-portal.html#what-youll-find-here",
+    "href": "dashboard-portal.html#what-youll-find-here",
+    "title": "CEP Dashboard",
+    "section": "",
+    "text": "This page is the entry point to my Quarto dashboard. It’s built for my MSDM Culminating Experience Project (CEP), where my part of the work focuses on where Cal Poly Pomona’s Collins College of Hospitality Management loses prospective students between applying and enrolling, and which factors most influence the decision to enroll. Part of that work is a survey of current students.\nThe client data isn’t available yet, so this version uses Case 31, a credit union member survey with 128 respondents. It’s the same kind of data I’ll be reporting on for the CEP: rating scales, yes or no questions, and group comparisons. That makes it a good stand in for building the layout and charts now.\nOpen the full dashboard →"
+  },
+  {
+    "objectID": "dashboard-portal.html#quick-preview",
+    "href": "dashboard-portal.html#quick-preview",
+    "title": "CEP Dashboard",
+    "section": "Quick preview",
+    "text": "Quick preview\n\n\n\nOverview page of the dashboard. Click to open the full interactive version."
+  },
+  {
+    "objectID": "dashboard-portal.html#what-the-data-shows",
+    "href": "dashboard-portal.html#what-the-data-shows",
+    "title": "CEP Dashboard",
+    "section": "What the data shows",
+    "text": "What the data shows\n\n\nEmployees are the strength\nMembers rate staff highly. Courtesy (4.35 out of 5) and helpfulness (4.31) lead, with professionalism and availability close behind at 4.08.\n\n\nOverall satisfaction is strong\n84% of members who gave a rating called the credit union Excellent or Good, and only 3 members rated it Poor or Very Poor.\n\n\nRates are the biggest opportunity\n“Rates are lower than at other institutions” scored 3.06, the lowest of any statement. That points to a messaging or pricing gap worth digging into.\n\n\nLoan applications vary by location\nHeadquarters members gave employees a higher score (4.28 vs. 4.14) but found loan applications less simple (3.28 vs. 3.61) than members at other locations."
+  },
+  {
+    "objectID": "dashboard-portal.html#how-the-dashboard-is-organized",
+    "href": "dashboard-portal.html#how-the-dashboard-is-organized",
+    "title": "CEP Dashboard",
+    "section": "How the dashboard is organized",
+    "text": "How the dashboard is organized\n\n\n\n\n\n\n\nPage\nWhat it shows\n\n\n\n\nOverview\nFour headline numbers, employee ratings, credit union statements, the overall rating, and a headquarters comparison\n\n\nStatements\nWhether statements come often enough, how accurate they are, and whether members understand them\n\n\nData\nA table of the responses used, plus notes on scales and what was left out"
+  },
+  {
+    "objectID": "dashboard-portal.html#how-it-was-built",
+    "href": "dashboard-portal.html#how-it-was-built",
+    "title": "CEP Dashboard",
+    "section": "How it was built",
+    "text": "How it was built\nThe dashboard is a single Quarto file using format: dashboard. Python reads the SPSS file with pyreadstat, pandas calculates the averages and percentages, and plotly draws the interactive charts. Value boxes, rows, and pages are all set with Quarto’s dashboard layout syntax:\nformat:\n  dashboard:\n    orientation: rows\n# Overview          &lt;- a page (tab) of the dashboard\n## Row {height=26%} &lt;- a row of cards on that page\nWhen the CEP data arrives, the same structure can be pointed at the Collins College admissions and survey data with only the column names changing."
+  },
+  {
+    "objectID": "traffic.html",
+    "href": "traffic.html",
+    "title": "Website Analytics",
+    "section": "",
+    "text": "A portfolio is a small marketing funnel. A recruiter arrives from LinkedIn or a job application, scans the Home page, opens one or two projects, and either downloads the resume or leaves. GA4 shows which of those steps actually happen, so I can improve the site the same way I would improve a client’s landing page."
+  },
+  {
+    "objectID": "traffic.html#why-measure-a-portfolio",
+    "href": "traffic.html#why-measure-a-portfolio",
+    "title": "Website Analytics",
+    "section": "",
+    "text": "A portfolio is a small marketing funnel. A recruiter arrives from LinkedIn or a job application, scans the Home page, opens one or two projects, and either downloads the resume or leaves. GA4 shows which of those steps actually happen, so I can improve the site the same way I would improve a client’s landing page."
+  },
+  {
+    "objectID": "traffic.html#measurement-plan",
+    "href": "traffic.html#measurement-plan",
+    "title": "Website Analytics",
+    "section": "Measurement plan",
+    "text": "Measurement plan\n\n\n\n\n\n\n\n\nBusiness question\nGA4 metric or event\nWhere to find it\n\n\n\n\nIs anyone visiting, and from where?\nUsers, sessions, session source / medium\nReports › Acquisition › Traffic acquisition\n\n\nWhich work gets attention?\nViews by page title, engagement time\nReports › Engagement › Pages and screens\n\n\nDo visitors take the next step?\nresume_download and deck_open key events\nReports › Engagement › Events\n\n\nDo people stay or bounce?\nEngagement rate, average engagement time\nReports › Engagement › Overview\n\n\nWhat devices do recruiters use?\nDevice category\nReports › Tech › Overview\n\n\n\nThe two key events matter most because they are the portfolio’s conversions: a resume download means a visitor is seriously considering me, and opening the deck means they wanted to see how I present."
+  },
+  {
+    "objectID": "traffic.html#how-tracking-is-set-up",
+    "href": "traffic.html#how-tracking-is-set-up",
+    "title": "Website Analytics",
+    "section": "How tracking is set up",
+    "text": "How tracking is set up\n\nGA4 property and web stream. Created a property for this site and a web data stream for naran115.github.io. Enhanced measurement is on, so page views, scrolls, outbound clicks, and file downloads are collected automatically.\nTag on every page. The Google tag lives in one file, _ga4.html, and Quarto adds it to the &lt;head&gt; of every page through _quarto.yml:\n\n\n\n_quarto.yml\n\nformat:\n  html:\n    include-in-header: _ga4.html\n\n\nCustom events. A short script in the same file sends a resume_download event when the PDF link is clicked and a deck_open event when the presentation is opened. Both are marked as key events in GA4.\nSearch engine readiness. Every page has a title and meta description, the site publishes a sitemap.xml and robots.txt, and Open Graph tags give the site a branded preview card when it is shared on LinkedIn."
+  },
+  {
+    "objectID": "traffic.html#traffic-report",
+    "href": "traffic.html#traffic-report",
+    "title": "Website Analytics",
+    "section": "Traffic report",
+    "text": "Traffic report\n\nData window. Tracking went live on December 10, 2026, so this report covers the first days of data. Standard GA4 reports take 24 to 48 hours to process, which means the earliest numbers come from the Realtime report.\n\n\nThe first Realtime snapshot will be added here after the launch day visits are recorded."
+  },
+  {
+    "objectID": "traffic.html#what-i-expect-to-learn-and-what-i-will-change",
+    "href": "traffic.html#what-i-expect-to-learn-and-what-i-will-change",
+    "title": "Website Analytics",
+    "section": "What I expect to learn, and what I will change",
+    "text": "What I expect to learn, and what I will change\n\n\nIf most traffic comes from LinkedIn\nFeature the strongest project at the top of Home and add a short “start here” path for recruiters.\n\n\nIf people open projects but skip the resume\nAdd a resume button to the bottom of each case study, where interest is highest.\n\n\nIf engagement time is short on analytics pages\nLead each analytics project with the business takeaway before any methods or code.\n\n\nIf mobile visits dominate\nCheck every chart and table at phone width, since recruiters often browse between meetings."
+  },
+  {
+    "objectID": "traffic.html#limits-of-this-data",
+    "href": "traffic.html#limits-of-this-data",
+    "title": "Website Analytics",
+    "section": "Limits of this data",
+    "text": "Limits of this data\nA new personal site has small numbers, so early results describe behavior rather than prove it. My own visits and classmates reviewing the site this week will inflate the first few days, so I will add an internal traffic filter for my own IP address and read early numbers with that in mind. The plan is to read trends monthly once there is steady traffic from applications and LinkedIn."
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "Member Insights Deck",
+    "section": "",
+    "text": "Audience: the credit union’s board of directors. Goal: in about five minutes, move from “what members think” to three decisions the board can approve.\n\n\n\n\nOpen full screen → Use the arrow keys to move through slides, press F for full screen, S for speaker notes, and M for the slide menu."
+  },
+  {
+    "objectID": "presentation.html#the-presentation",
+    "href": "presentation.html#the-presentation",
+    "title": "Member Insights Deck",
+    "section": "",
+    "text": "Audience: the credit union’s board of directors. Goal: in about five minutes, move from “what members think” to three decisions the board can approve.\n\n\n\n\nOpen full screen → Use the arrow keys to move through slides, press F for full screen, S for speaker notes, and M for the slide menu."
+  },
+  {
+    "objectID": "presentation.html#how-the-story-is-built",
+    "href": "presentation.html#how-the-story-is-built",
+    "title": "Member Insights Deck",
+    "section": "How the story is built",
+    "text": "How the story is built\nThe deck follows a simple pattern a board can follow without a statistics background. Each section opens with a dark divider slide that states the finding as a headline, then one chart proves it, and a tinted box says what it means.\n\n\n\n\n\n\n\n\nSection\nHeadline\nEvidence\n\n\n\n\n1\nMembers love the people, less sure about price\nAverage agreement on nine statements; the rate question is the only one at neutral\n\n\n2\nThey know our loans, they just don’t use them\nStacked awareness and use bars for eleven services\n\n\n3\nOperations run well, two small fixes\nOverall rating donut plus statement and privacy results\n\n\nClose\nThree decisions\nOne recommendation per finding"
+  },
+  {
+    "objectID": "presentation.html#how-i-styled-the-slides",
+    "href": "presentation.html#how-i-styled-the-slides",
+    "title": "Member Insights Deck",
+    "section": "How I styled the slides",
+    "text": "How I styled the slides\nEverything visual comes from one custom SCSS theme file, deck.scss, layered on top of Revealjs’s default theme:\n\n\npresentation/member-insights.qmd\n\nformat:\n  revealjs:\n    theme: [default, deck.scss]\n    slide-number: c/t\n    footer: \"Employees Federal Credit Union · Member Survey (n = 128)\"\n    title-slide-attributes:\n      data-background-color: \"#004D40\"\n    auto-stretch: false\n\nBrand variables. The theme starts by setting Revealjs’s Sass variables to the same teal palette as this website, so headings, links, the progress bar, and slide numbers all match.\n\n\npresentation/deck.scss\n\n/*-- scss:defaults --*/\n$brand-teal:    #00695C;\n$brand-teal-dk: #004D40;\n$brand-teal-lt: #E0F2F1;\n$brand-coral:   #E4572E;   // used only to flag the problem area\n$presentation-heading-color: $brand-teal-dk;\n$presentation-heading-font-weight: 800;\n\nReusable classes. Instead of styling each slide by hand, I wrote a few classes and applied them with Quarto’s {.class} syntax:\n\n\npresentation/deck.scss\n\n/*-- scss:rules --*/\n.reveal h2::after {            // teal underline under every slide title\n  content: \"\"; display: block; width: 90px; height: 6px;\n  background: $brand-teal; border-radius: 3px;\n}\n.big-stat { font-size: 3.2em; font-weight: 800; color: $brand-teal; }\n.insight  { background: $brand-teal-lt; border-left: 10px solid $brand-teal;\n            border-radius: 10px; padding: 0.5em 0.8em; }\n.decision { border: 2px solid $brand-teal-lt; border-radius: 14px; }\n\nRevealjs features used\n\n\nLayout\nColumns for side by side stats and charts, section divider slides with background-color, and a footer on every slide.\n\n\nMotion\nFragments reveal each stat and insight one at a time, an incremental list builds the operations slide, and auto-animate carries the “On price” slide into its follow up.\n\n\nLive charts\nEvery chart is drawn at render time in Python (pyreadstat, pandas, matplotlib) straight from the SPSS file, so the numbers cannot drift from the data.\n\n\nPresenter tools\nSpeaker notes, a slide menu, c/t slide numbers, and hash links so any slide can be shared directly.\n\n\nColor as meaning. Teal means “strength,” light teal means “neutral or secondary,” and coral appears only where there is a problem to solve. That single rule lets the board read each chart before I say anything."
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "These projects come from agency work, a self initiated brand campaign for AMC Theatres, a paid consulting internship, and community events. Each one follows the same structure: the problem, what I did, and what changed.\n\n\n\n\n\n\n\n\n\n\nThe Second Feature: An AMC Theatres Spec Campaign\n\n\n\nBrand Campaign\n\n\nLoyalty\n\n\nMobile App\n\n\nSpec Work\n\n\n\nA spec brand campaign for AMC Theatres by Aldo Naranjo: an in app trailer reel vote and a four step reward path that turns blockbuster audiences into indie film audiences…\n\n\n\n\n\n\n\n\n\n\n\n\n\nGoogle Ads Turnaround: 3x Monthly Leads\n\n\n\nGoogle Ads\n\n\nPPC\n\n\nLead Generation\n\n\n\nRebuilding a lead generation account by fixing the bidding strategy order.\n\n\n\n\n\n\n\n\n\n\n\n\n\nConversion Tracking That Clients Can Trust\n\n\n\nGoogle Tag Manager\n\n\nGA4\n\n\nGoogle Ads\n\n\nTracking\n\n\n\nSetting up and auditing Google Tag Manager tracking so every form fill, call, and booking click is counted.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWellness Ranch: Digital Strategy for a Nonprofit\n\n\n\nStrategy\n\n\nBrand Positioning\n\n\nSEO\n\n\nNonprofit\n\n\n\nA digital marketing plan and SEO strategy for an equine assisted therapy nonprofit, built around the insight that its real constraint is donor funding, not patients.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCity of Lakewood Halloween Event\n\n\n\nEvents\n\n\nCommunity\n\n\nOperations\n\n\n\nRunning the games and activities segment for about 1,000 attendees.\n\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Aldo Naranjo",
+    "section": "",
+    "text": "Account Executive · Digital Marketing · Paid Search + Analytics\nI’m an Account Executive at Unbiazed, a digital marketing agency in Brea, CA, and a graduate student in Cal Poly Pomona’s MS in Digital Marketing program. I run client meetings, build the decks behind them, and back every recommendation with real performance data.\nSee my work → Resume"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Aldo Naranjo",
+    "section": "About me",
+    "text": "About me\nMy role grew out of PPC Analyst work, so I came into account management knowing the Google Ads, tracking, and reporting side of every account. Today I lead client meetings, create the presentation decks for them, and walk our design team through new website pages before they go live. I’m based in the Cerritos and Lakewood area and I’m bilingual in English and Spanish.\nMy path into marketing started in theater at USC. That training still shows up in how I work with clients: I listen for what they actually need, I think about the audience before the channel, and I explain the numbers in plain language."
+  },
+  {
+    "objectID": "index.html#highlights",
+    "href": "index.html#highlights",
+    "title": "Aldo Naranjo",
+    "section": "Highlights",
+    "text": "Highlights\n\n\n3x Monthly leads after rebuilding a Google Ads account’s bidding strategy\n\n\n15 Client accounts supported across paid search, tracking, and reporting\n\n\n4 films per run in my AMC spec campaign, with a reward that grows on every return visit"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Aldo Naranjo",
     "section": "Skills",
-    "text": "Skills\n\n\n\n\n\n\n\nArea\nTools and strengths\n\n\n\n\nClient and account management\nClient meetings, presentation decks, design team briefs, onboarding, CRM\n\n\nMarketing technology\nGoogle Ads, Google Analytics 4, Google Tag Manager, Looker Studio, SEMrush, Excel\n\n\nAnalytics\nSQL, BigQuery, R, Python, Quarto, survey research, structural equation modeling\n\n\nLanguages\nBilingual, English and Spanish\n\n\n\nCertifications: Google Analytics · Google Ads · HubSpot Inbound Marketing · SEMrush SEO Toolkit · SEMrush Content Marketing · Excel Pivot Tables"
+    "text": "Skills\nClient meetings and decks Design team briefs Google Ads Meta Ads Google Analytics 4 Google Tag Manager Looker Studio SEMrush and SEO SQL and BigQuery R and Quarto Survey research and SEM Bilingual English and Spanish\nCertifications: Google Analytics, Google Ads, HubSpot Inbound Marketing, SEMrush SEO Toolkit, SEMrush Content Marketing, and Excel Pivot Tables."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Aldo Naranjo",
+    "section": "Education",
+    "text": "Education\n\n\nGraduate\nMS in Digital Marketing, Cal Poly Pomona\nAug 2025 to present\nAI in Marketing · Consumer Psychology · Marketing Research · SQL and Analytics · Statistics in R\n\n\nUndergraduate\nBA in Theater, Minor in Cinematic Arts, University of Southern California\n2019 to 2022"
+  },
+  {
+    "objectID": "index.html#explore",
+    "href": "index.html#explore",
+    "title": "Aldo Naranjo",
+    "section": "Explore my work",
+    "text": "Explore my work\n\n\n01\n\nDigital Marketing\nThe AMC Second Feature campaign, a paid search turnaround, conversion tracking, and nonprofit strategy.\nSee projects →\n\n\n\n02\n\nMarketing Analytics\nSurvey analysis, structural equation modeling, SQL, BigQuery, and dashboards.\nSee projects →\n\n\n\n03\n\nMember Insights Deck\nA Revealjs presentation that turns a credit union survey into three decisions.\nView the deck →"
+  },
+  {
+    "objectID": "analytics.html",
+    "href": "analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "Most of this work was built in R, Python, and SQL during my MS in Digital Marketing, and every report is reproducible: the code, data, and published output live on GitHub. The analyses move from basic questions (“what do members think?”) to models that test why (“what actually drives loyalty?”).\n\n\n\n\n\n\n\n\n\n\nCollins College CEP: Application to Enrollment\n\n\n\nResearch\n\n\nSurvey Design\n\n\nHigher Ed\n\n\nIn Progress\n\n\n\nCapstone research on where a hospitality college loses prospective students between applying and enrolling.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCredit Union Member Survey: Full Analysis Series\n\n\n\nR\n\n\nSurvey Research\n\n\nHypothesis Testing\n\n\nQuarto\n\n\n\nSix reports that take one 128 member survey from raw data to tested hypotheses, all in R and Quarto.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives the Overall Rating? A Structural Equation Model\n\n\n\nR\n\n\nlavaan\n\n\nSEM\n\n\nCFA\n\n\n\nA measurement model and structural model in lavaan that test how employees and operations shape members’ overall rating.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMember Insights Deck (Revealjs)\n\n\n\nRevealjs\n\n\nQuarto\n\n\nPython\n\n\nPresentation\n\n\n\nA custom styled Revealjs presentation that turns the credit union survey into three decisions for the board.\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis Website’s Traffic in GA4\n\n\n\nGA4\n\n\nMeasurement Planning\n\n\nSEO\n\n\n\nMeasurement plan, tracking setup, and the first traffic data for this portfolio site.\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom GA4 Events to a Looker Studio Dashboard\n\n\n\nBigQuery\n\n\nSQL\n\n\nGA4\n\n\nLooker Studio\n\n\n\nQuerying raw GA4 event data in BigQuery, building an analytics mart, and connecting it to Looker Studio.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSQL and BigQuery Learning Portfolio\n\n\n\nSQL\n\n\nBigQuery\n\n\nQuarto\n\n\nAnalytics\n\n\n\nThree DataCamp courses documented as a reusable reference, published with Quarto and GitHub Pages.\n\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "presentation/member-insights.html#who-we-heard-from",
@@ -196,228 +399,109 @@
     "text": "Thank you\nAldo Naranjo · Portfolio · LinkedIn\nAnalysis in Python with pandas and matplotlib · Built with Quarto Revealjs · Full statistical reports in the Case 31 series"
   },
   {
-    "objectID": "analytics.html",
-    "href": "analytics.html",
-    "title": "Marketing Analytics",
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
     "section": "",
-    "text": "Most of this work was built in R, Python, and SQL during my MS in Digital Marketing, and every report is reproducible: the code, data, and published output live on GitHub. The analyses move from basic questions (“what do members think?”) to models that test why (“what actually drives loyalty?”).\n\n\n\n\n\n\n\n\n\n\nCollins College CEP: Application to Enrollment\n\n\n\nResearch\n\n\nSurvey Design\n\n\nHigher Ed\n\n\nIn Progress\n\n\n\nCapstone research on where a hospitality college loses prospective students between applying and enrolling.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCredit Union Member Survey: Full Analysis Series\n\n\n\nR\n\n\nSurvey Research\n\n\nHypothesis Testing\n\n\nQuarto\n\n\n\nSix reports that take one 128 member survey from raw data to tested hypotheses, all in R and Quarto.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives the Overall Rating? A Structural Equation Model\n\n\n\nR\n\n\nlavaan\n\n\nSEM\n\n\nCFA\n\n\n\nA measurement model and structural model in lavaan that test how employees and operations shape members’ overall rating.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMember Insights Deck (Revealjs)\n\n\n\nRevealjs\n\n\nQuarto\n\n\nPython\n\n\nPresentation\n\n\n\nA custom styled Revealjs presentation that turns the credit union survey into three decisions for the board.\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis Website’s Traffic in GA4\n\n\n\nGA4\n\n\nMeasurement Planning\n\n\nSEO\n\n\n\nMeasurement plan, tracking setup, and the first traffic data for this portfolio site.\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom GA4 Events to a Looker Studio Dashboard\n\n\n\nBigQuery\n\n\nSQL\n\n\nGA4\n\n\nLooker Studio\n\n\n\nQuerying raw GA4 event data in BigQuery, building an analytics mart, and connecting it to Looker Studio.\n\n\n\n\n\n\n\n\n\n\n\n\n\nSQL and BigQuery Learning Portfolio\n\n\n\nSQL\n\n\nBigQuery\n\n\nQuarto\n\n\nAnalytics\n\n\n\nThree DataCamp courses documented as a reusable reference, published with Quarto and GitHub Pages.\n\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n Back to top"
+    "text": "Account executive with a PPC analyst background, so every client conversation is grounded in real performance data. I lead client meetings, build the decks behind them, guide website work with our design team, and manage paid search, tracking, and reporting across 15 accounts.\n\nDownload PDF"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Aldo Naranjo",
-    "section": "",
-    "text": "I’m an Account Executive at Unbiazed, a digital marketing agency in Brea, CA, and a graduate student in Cal Poly Pomona’s MS in Digital Marketing program. My role grew out of PPC Analyst work, so I came into account management knowing the Google Ads, tracking, and reporting side of every account. Today I run client meetings, build the decks for them, and walk our design team through new website pages before they go live. I’m based in the Cerritos and Lakewood area and I’m bilingual in English and Spanish.\nMy path into marketing started in theater at USC. That training still shows up in how I work with clients: I listen for what they actually need, I think about the audience before the channel, and I explain the numbers in plain language."
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\n\nAccount Executive\n\nUnbiazed LLC · Brea, CA · role grew from PPC Analyst FEB 2026 → NOW\n\n\nLead client meetings across 15 accounts and build the presentation decks for them, reviewing results in plain language and agreeing on next steps\nBrief the design team on new website and landing pages, walking through layout, content, and reference examples so each build fits the client’s goals\nRebuilt a lead generation account’s Google Ads bidding strategy, roughly tripling monthly leads (case study)\nSet up conversion tracking in Google Tag Manager and GA4 for forms, calls, and booking buttons (case study)\nProduce recurring performance reports in Excel and GA4 against each client’s goals, and keep CRM records current\n\n\n\nDigital Marketing Consultant\n\nWellness Ranch Equine Assisted Therapy · Micro internship AUG 2025 → MAY 2026\n\n\nBuilt a brand and community marketing strategy for a nonprofit with a two person team, reframing the goal from patient acquisition to donor funding (case study)\nRan an SEO audit in SEMrush and presented a phased action plan to leadership\n\n\n\nInsurance Eligibility and Authorization Coordinator\n\nActive Steps LLC · Garden Grove, CA AUG 2023 → DEC 2025\n\n\nMaintained records and reporting for nearly 500 clients across 4 regional territories\nConnected 4 Service Coordinators and 3 Clinical Directors, resolving process issues and keeping documentation current\n\n\n\nRecreation Leader, City Events\n\nCity of Lakewood AUG 2022 → DEC 2023\n\n\nPlanned and ran the activities program for a city event of close to 1,000 attendees, coordinating vendors and volunteers\n\n\n\nEvent Operations Staff\n\nUSC Athletics JAN 2022 → MAY 2022\n\n\nManaged guest check in and press credentialing for NCAA Division I events"
   },
   {
-    "objectID": "index.html#highlights",
-    "href": "index.html#highlights",
-    "title": "Aldo Naranjo",
-    "section": "Highlights",
-    "text": "Highlights\n\n\n3x Monthly leads after rebuilding a Google Ads account’s bidding strategy\n\n\n15 Client accounts supported across paid search, tracking, and reporting\n\n\n500 Clients whose records and reporting I coordinated in a prior coordinator role"
+    "objectID": "resume.html#selected-projects",
+    "href": "resume.html#selected-projects",
+    "title": "Resume",
+    "section": "Selected projects",
+    "text": "Selected projects\n\n\nBrand campaign\nThe Second Feature · AMC Theatres\nAn in app trailer reel vote and four step reward path that sends blockbuster audiences to smaller films.\n\n\nAnalytics\nMember Insights · credit union survey\nSurvey analysis and a structural equation model in R, presented as a Revealjs deck."
   },
   {
-    "objectID": "index.html#skills",
-    "href": "index.html#skills",
-    "title": "Aldo Naranjo",
-    "section": "Skills",
-    "text": "Skills\nClient relationship management Google Ads Google Analytics 4 Google Tag Manager SEMrush and SEO Client reporting SQL and BigQuery Looker Studio R and Quarto Survey research and SEM Excel Bilingual English and Spanish\nCertifications: Google Analytics, Google Ads, HubSpot Inbound Marketing, SEMrush SEO Toolkit, SEMrush Content Marketing, Email Marketing, Digital Marketing, Digital Advertising Strategy, and Excel Pivot Tables."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Aldo Naranjo",
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
     "section": "Education",
-    "text": "Education\n\n\nMS in Digital Marketing\nCal Poly Pomona\nAug 2025 to present\nAI in Marketing · Consumer Psychology · Marketing Research · SQL and Analytics · Statistics in R\n\n\nBA in Theater, Minor in Cinematic Arts\nUniversity of Southern California\n2019 to 2022"
+    "text": "Education\n\nMS, Digital Marketing\nCal Poly Pomona · Aug 2025 to present\nAI in Marketing · Consumer Psychology · Marketing Research · SQL and BigQuery · Statistics in R\n\n\nBA, Theater · Minor, Cinematic Arts\nUniversity of Southern California · 2019 to 2022"
   },
   {
-    "objectID": "index.html#explore-my-work",
-    "href": "index.html#explore-my-work",
-    "title": "Aldo Naranjo",
-    "section": "Explore my work",
-    "text": "Explore my work\n\n\nDigital Marketing\nPaid search turnarounds, conversion tracking, nonprofit strategy, and events.\nSee projects →\n\n\nMarketing Analytics\nSurvey analysis, structural equation modeling, SQL, BigQuery, and dashboards.\nSee projects →\n\n\nMember Insights Deck\nA Revealjs presentation that turns a credit union survey into three decisions.\nView the deck →"
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\nClient\nClient meetings Presentation decks Design team briefs Onboarding CRM\nMarketing tech\nGoogle Ads GA4 Google Tag Manager Looker Studio SEMrush Meta Ads Excel\nAnalytics\nSQL BigQuery R Python Quarto Survey research SEM"
   },
   {
-    "objectID": "digital-marketing.html",
-    "href": "digital-marketing.html",
-    "title": "Digital Marketing",
+    "objectID": "resume.html#certifications",
+    "href": "resume.html#certifications",
+    "title": "Resume",
+    "section": "Certifications",
+    "text": "Certifications\nGoogle Analytics · Google Ads · HubSpot Inbound Marketing · SEMrush SEO Toolkit · SEMrush Content Marketing · Excel Pivot Tables"
+  },
+  {
+    "objectID": "resume.html#languages",
+    "href": "resume.html#languages",
+    "title": "Resume",
+    "section": "Languages",
+    "text": "Languages\nEnglish and Spanish (bilingual)"
+  },
+  {
+    "objectID": "projects/marketing/amc-second-feature.html",
+    "href": "projects/marketing/amc-second-feature.html",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
     "section": "",
-    "text": "These projects come from agency work, a paid consulting internship, and community events. Each one follows the same structure: the problem, what I did, and what changed.\n\n\n\n\n\n\n\n\n\n\nGoogle Ads Turnaround: 3x Monthly Leads\n\n\n\nGoogle Ads\n\n\nPPC\n\n\nLead Generation\n\n\n\nRebuilding a lead generation account by fixing the bidding strategy order.\n\n\n\n\n\n\n\n\n\n\n\n\n\nConversion Tracking That Clients Can Trust\n\n\n\nGoogle Tag Manager\n\n\nGA4\n\n\nGoogle Ads\n\n\nTracking\n\n\n\nSetting up and auditing Google Tag Manager tracking so every form fill, call, and booking click is counted.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWellness Ranch: Digital Strategy for a Nonprofit\n\n\n\nStrategy\n\n\nSEO\n\n\nEmail\n\n\nNonprofit\n\n\n\nA brand positioning framework, segmented email plan, and SEO audit for an equine assisted therapy nonprofit.\n\n\n\n\n\n\n\n\n\n\n\n\n\nCity of Lakewood Halloween Event\n\n\n\nEvents\n\n\nCommunity\n\n\nOperations\n\n\n\nRunning the games and activities segment for about 1,000 attendees.\n\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n Back to top"
+    "text": "The insight: the audience for the small film is already in the building. They just came for something else.\nType: Spec campaign (self initiated, not commissioned by AMC)\nMy role: Concept, campaign strategy, reward design, and the pitch deck, with an app mockup in Figma\nAudience for the pitch: AMC’s marketing and programming leadership"
   },
   {
-    "objectID": "presentation.html",
-    "href": "presentation.html",
-    "title": "Member Insights Deck",
-    "section": "",
-    "text": "Audience: the credit union’s board of directors. Goal: in about five minutes, move from “what members think” to three decisions the board can approve.\n\n\n\n\nOpen full screen → Use the arrow keys to move through slides, press F for full screen, S for speaker notes, and M for the slide menu."
+    "objectID": "projects/marketing/amc-second-feature.html#the-problem",
+    "href": "projects/marketing/amc-second-feature.html#the-problem",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
+    "section": "The problem",
+    "text": "The problem\nBlockbusters fill seats, but only while the film is new. Once the urgency fades, theaters face weeks with no big release, and the smaller films playing in those weeks rarely get the attention they need. The audience that could fill those seats walks right past those posters on the way into the tentpole."
   },
   {
-    "objectID": "presentation.html#the-presentation",
-    "href": "presentation.html#the-presentation",
-    "title": "Member Insights Deck",
-    "section": "",
-    "text": "Audience: the credit union’s board of directors. Goal: in about five minutes, move from “what members think” to three decisions the board can approve.\n\n\n\n\nOpen full screen → Use the arrow keys to move through slides, press F for full screen, S for speaker notes, and M for the slide menu."
+    "objectID": "projects/marketing/amc-second-feature.html#the-idea-the-second-feature",
+    "href": "projects/marketing/amc-second-feature.html#the-idea-the-second-feature",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
+    "section": "The idea: The Second Feature",
+    "text": "The idea: The Second Feature\nThe trailer reel is the one moment when an audience has their phones down and the sound up. The Second Feature uses that moment. Before a blockbuster starts, AMC shows four trailers for smaller films and asks one question: which one are you going to see? Guests vote with one tap in the AMC app, and the vote becomes the start of a short, rewarding path back to the theater."
   },
   {
-    "objectID": "presentation.html#how-the-story-is-built",
-    "href": "presentation.html#how-the-story-is-built",
-    "title": "Member Insights Deck",
-    "section": "How the story is built",
-    "text": "How the story is built\nThe deck follows a simple pattern a board can follow without a statistics background. Each section opens with a dark divider slide that states the finding as a headline, then one chart proves it, and a tinted box says what it means.\n\n\n\n\n\n\n\n\nSection\nHeadline\nEvidence\n\n\n\n\n1\nMembers love the people, less sure about price\nAverage agreement on nine statements; the rate question is the only one at neutral\n\n\n2\nThey know our loans, they just don’t use them\nStacked awareness and use bars for eleven services\n\n\n3\nOperations run well, two small fixes\nOverall rating donut plus statement and privacy results\n\n\nClose\nThree decisions\nOne recommendation per finding"
+    "objectID": "projects/marketing/amc-second-feature.html#how-it-works",
+    "href": "projects/marketing/amc-second-feature.html#how-it-works",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
+    "section": "How it works",
+    "text": "How it works\n\n\nStep 01\n\nThe prompt\nA short card and four trailers play about thirty seconds before the feature.\n\n\n\nStep 02\n\nThe vote\nOne tap in the AMC app picks a film. The vote is tied to the guest’s account.\n\n\n\nStep 03\n\nFirst return\nComing back to see the chosen film earns a free popcorn, and the set begins.\n\n\n\nStep 04\n\nSecond return\nThe next film in the set earns popcorn and a drink.\n\n\n\nStep 05\n\nThird return\nThe third film earns 50% off a buddy ticket, so the guest brings someone new.\n\n\n\nStep 06\n\nThe complete set\nFinishing all four earns a companion seat to the next blockbuster, which starts the next cycle.\n\n\n\nRewards grow with every visit, so nobody walks away empty handed, and the structure keeps the data clean: every vote and every return is a real signal of interest, not a contest entry."
   },
   {
-    "objectID": "presentation.html#how-i-styled-the-slides",
-    "href": "presentation.html#how-i-styled-the-slides",
-    "title": "Member Insights Deck",
-    "section": "How I styled the slides",
-    "text": "How I styled the slides\nEverything visual comes from one custom SCSS theme file, deck.scss, layered on top of Revealjs’s default theme:\n\n\npresentation/member-insights.qmd\n\nformat:\n  revealjs:\n    theme: [default, deck.scss]\n    slide-number: c/t\n    footer: \"Employees Federal Credit Union · Member Survey (n = 128)\"\n    title-slide-attributes:\n      data-background-color: \"#004D40\"\n    auto-stretch: false\n\nBrand variables. The theme starts by setting Revealjs’s Sass variables to the same teal palette as this website, so headings, links, the progress bar, and slide numbers all match.\n\n\npresentation/deck.scss\n\n/*-- scss:defaults --*/\n$brand-teal:    #00695C;\n$brand-teal-dk: #004D40;\n$brand-teal-lt: #E0F2F1;\n$brand-coral:   #E4572E;   // used only to flag the problem area\n$presentation-heading-color: $brand-teal-dk;\n$presentation-heading-font-weight: 800;\n\nReusable classes. Instead of styling each slide by hand, I wrote a few classes and applied them with Quarto’s {.class} syntax:\n\n\npresentation/deck.scss\n\n/*-- scss:rules --*/\n.reveal h2::after {            // teal underline under every slide title\n  content: \"\"; display: block; width: 90px; height: 6px;\n  background: $brand-teal; border-radius: 3px;\n}\n.big-stat { font-size: 3.2em; font-weight: 800; color: $brand-teal; }\n.insight  { background: $brand-teal-lt; border-left: 10px solid $brand-teal;\n            border-radius: 10px; padding: 0.5em 0.8em; }\n.decision { border: 2px solid $brand-teal-lt; border-radius: 14px; }\n\nRevealjs features used\n\n\nLayout\nColumns for side by side stats and charts, section divider slides with background-color, and a footer on every slide.\n\n\nMotion\nFragments reveal each stat and insight one at a time, an incremental list builds the operations slide, and auto-animate carries the “On price” slide into its follow up.\n\n\nLive charts\nEvery chart is drawn at render time in Python (pyreadstat, pandas, matplotlib) straight from the SPSS file, so the numbers cannot drift from the data.\n\n\nPresenter tools\nSpeaker notes, a slide menu, c/t slide numbers, and hash links so any slide can be shared directly.\n\n\nColor as meaning. Teal means “strength,” light teal means “neutral or secondary,” and coral appears only where there is a problem to solve. That single rule lets the board read each chart before I say anything."
+    "objectID": "projects/marketing/amc-second-feature.html#why-it-works-for-amc",
+    "href": "projects/marketing/amc-second-feature.html#why-it-works-for-amc",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
+    "section": "Why it works for AMC",
+    "text": "Why it works for AMC\n\n\n\n\n\n\n\nPrinciple\nWhat it means\n\n\n\n\nAMC controls the pipeline\nAMC picks the four films, the blockbuster they attach to, and when each run opens and closes. It is not always on; it targets specific showings over a six to eight week window.\n\n\nAMC buys awareness instead of renting it\nThe attention stays in house and points at the films AMC needs to fill seats for, rather than going to outside ad platforms.\n\n\nPoints are a deposit, not a giveaway\nDistributors fund the rewards against their trailer slot, and AMC holds the currency until it is redeemed.\n\n\nThe run pays for the quiet weeks\nVotes are matched to ticket scans, giving AMC trailer to ticket attribution no one else in the chain can produce. That proof helps program the weeks when nothing big is out."
   },
   {
-    "objectID": "traffic.html",
-    "href": "traffic.html",
-    "title": "Website Analytics",
-    "section": "",
-    "text": "A portfolio is a small marketing funnel. A recruiter arrives from LinkedIn or a job application, scans the Home page, opens one or two projects, and either downloads the resume or leaves. GA4 shows which of those steps actually happen, so I can improve the site the same way I would improve a client’s landing page."
+    "objectID": "projects/marketing/amc-second-feature.html#how-success-is-measured",
+    "href": "projects/marketing/amc-second-feature.html#how-success-is-measured",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
+    "section": "How success is measured",
+    "text": "How success is measured\nThe primary goal is admissions to the four films: did more people see movies that had limited visibility? Supporting metrics:\n\nParticipation rate: share of guests who vote during the trailer reel\nCompletion rate: share of voters who finish the full set\nConcessions redeemed: popcorn and drink rewards claimed during return visits\nTrailer to ticket attribution: votes matched to ticket scans for each film"
   },
   {
-    "objectID": "traffic.html#why-measure-a-portfolio",
-    "href": "traffic.html#why-measure-a-portfolio",
-    "title": "Website Analytics",
-    "section": "",
-    "text": "A portfolio is a small marketing funnel. A recruiter arrives from LinkedIn or a job application, scans the Home page, opens one or two projects, and either downloads the resume or leaves. GA4 shows which of those steps actually happen, so I can improve the site the same way I would improve a client’s landing page."
+    "objectID": "projects/marketing/amc-second-feature.html#risks-i-planned-for",
+    "href": "projects/marketing/amc-second-feature.html#risks-i-planned-for",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
+    "section": "Risks I planned for",
+    "text": "Risks I planned for\n\nProfit is not tied to completion. Every return visit is a ticket sale, so the program pays off even when guests stop after one or two films.\nA grace window keeps guests from giving up if they miss a film before it leaves theaters.\nStaggered release dates need advance coordination with distributors so all four films are playing during the run.\nPhones in the theater. The vote happens before the feature, and a reminder to put phones away right after it backs up the standard on screen announcement."
   },
   {
-    "objectID": "traffic.html#measurement-plan",
-    "href": "traffic.html#measurement-plan",
-    "title": "Website Analytics",
-    "section": "Measurement plan",
-    "text": "Measurement plan\n\n\n\n\n\n\n\n\nBusiness question\nGA4 metric or event\nWhere to find it\n\n\n\n\nIs anyone visiting, and from where?\nUsers, sessions, session source / medium\nReports › Acquisition › Traffic acquisition\n\n\nWhich work gets attention?\nViews by page title, engagement time\nReports › Engagement › Pages and screens\n\n\nDo visitors take the next step?\nresume_download and deck_open key events\nReports › Engagement › Events\n\n\nDo people stay or bounce?\nEngagement rate, average engagement time\nReports › Engagement › Overview\n\n\nWhat devices do recruiters use?\nDevice category\nReports › Tech › Overview\n\n\n\nThe two key events matter most because they are the portfolio’s conversions: a resume download means a visitor is seriously considering me, and opening the deck means they wanted to see how I present."
-  },
-  {
-    "objectID": "traffic.html#how-tracking-is-set-up",
-    "href": "traffic.html#how-tracking-is-set-up",
-    "title": "Website Analytics",
-    "section": "How tracking is set up",
-    "text": "How tracking is set up\n\nGA4 property and web stream. Created a property for this site and a web data stream for naran115.github.io. Enhanced measurement is on, so page views, scrolls, outbound clicks, and file downloads are collected automatically.\nTag on every page. The Google tag lives in one file, _ga4.html, and Quarto adds it to the &lt;head&gt; of every page through _quarto.yml:\n\n\n\n_quarto.yml\n\nformat:\n  html:\n    include-in-header: _ga4.html\n\n\nCustom events. A short script in the same file sends a resume_download event when the PDF link is clicked and a deck_open event when the presentation is opened. Both are marked as key events in GA4.\nSearch engine readiness. Every page has a title and meta description, the site publishes a sitemap.xml and robots.txt, and Open Graph tags give the site a branded preview card when it is shared on LinkedIn."
-  },
-  {
-    "objectID": "traffic.html#traffic-report",
-    "href": "traffic.html#traffic-report",
-    "title": "Website Analytics",
-    "section": "Traffic report",
-    "text": "Traffic report\n\nData window. Tracking went live on December 10, 2026, so this report covers the first days of data. Standard GA4 reports take 24 to 48 hours to process, which means the earliest numbers come from the Realtime report.\n\n\nThe first Realtime snapshot will be added here after the launch day visits are recorded."
-  },
-  {
-    "objectID": "traffic.html#what-i-expect-to-learn-and-what-i-will-change",
-    "href": "traffic.html#what-i-expect-to-learn-and-what-i-will-change",
-    "title": "Website Analytics",
-    "section": "What I expect to learn, and what I will change",
-    "text": "What I expect to learn, and what I will change\n\n\nIf most traffic comes from LinkedIn\nFeature the strongest project at the top of Home and add a short “start here” path for recruiters.\n\n\nIf people open projects but skip the resume\nAdd a resume button to the bottom of each case study, where interest is highest.\n\n\nIf engagement time is short on analytics pages\nLead each analytics project with the business takeaway before any methods or code.\n\n\nIf mobile visits dominate\nCheck every chart and table at phone width, since recruiters often browse between meetings."
-  },
-  {
-    "objectID": "traffic.html#limits-of-this-data",
-    "href": "traffic.html#limits-of-this-data",
-    "title": "Website Analytics",
-    "section": "Limits of this data",
-    "text": "Limits of this data\nA new personal site has small numbers, so early results describe behavior rather than prove it. My own visits and classmates reviewing the site this week will inflate the first few days, so I will add an internal traffic filter for my own IP address and read early numbers with that in mind. The plan is to read trends monthly once there is steady traffic from applications and LinkedIn."
-  },
-  {
-    "objectID": "dashboard-portal.html",
-    "href": "dashboard-portal.html",
-    "title": "CEP Dashboard",
-    "section": "",
-    "text": "This page is the entry point to my Quarto dashboard. It’s built for my MSDM Culminating Experience Project (CEP), where my part of the work focuses on where Cal Poly Pomona’s Collins College of Hospitality Management loses prospective students between applying and enrolling, and which factors most influence the decision to enroll. Part of that work is a survey of current students.\nThe client data isn’t available yet, so this version uses Case 31, a credit union member survey with 128 respondents. It’s the same kind of data I’ll be reporting on for the CEP: rating scales, yes or no questions, and group comparisons. That makes it a good stand in for building the layout and charts now.\nOpen the full dashboard →"
-  },
-  {
-    "objectID": "dashboard-portal.html#what-youll-find-here",
-    "href": "dashboard-portal.html#what-youll-find-here",
-    "title": "CEP Dashboard",
-    "section": "",
-    "text": "This page is the entry point to my Quarto dashboard. It’s built for my MSDM Culminating Experience Project (CEP), where my part of the work focuses on where Cal Poly Pomona’s Collins College of Hospitality Management loses prospective students between applying and enrolling, and which factors most influence the decision to enroll. Part of that work is a survey of current students.\nThe client data isn’t available yet, so this version uses Case 31, a credit union member survey with 128 respondents. It’s the same kind of data I’ll be reporting on for the CEP: rating scales, yes or no questions, and group comparisons. That makes it a good stand in for building the layout and charts now.\nOpen the full dashboard →"
-  },
-  {
-    "objectID": "dashboard-portal.html#quick-preview",
-    "href": "dashboard-portal.html#quick-preview",
-    "title": "CEP Dashboard",
-    "section": "Quick preview",
-    "text": "Quick preview\n\n\n\nOverview page of the dashboard. Click to open the full interactive version."
-  },
-  {
-    "objectID": "dashboard-portal.html#what-the-data-shows",
-    "href": "dashboard-portal.html#what-the-data-shows",
-    "title": "CEP Dashboard",
-    "section": "What the data shows",
-    "text": "What the data shows\n\n\nEmployees are the strength\nMembers rate staff highly. Courtesy (4.35 out of 5) and helpfulness (4.31) lead, with professionalism and availability close behind at 4.08.\n\n\nOverall satisfaction is strong\n84% of members who gave a rating called the credit union Excellent or Good, and only 3 members rated it Poor or Very Poor.\n\n\nRates are the biggest opportunity\n“Rates are lower than at other institutions” scored 3.06, the lowest of any statement. That points to a messaging or pricing gap worth digging into.\n\n\nLoan applications vary by location\nHeadquarters members gave employees a higher score (4.28 vs. 4.14) but found loan applications less simple (3.28 vs. 3.61) than members at other locations."
-  },
-  {
-    "objectID": "dashboard-portal.html#how-the-dashboard-is-organized",
-    "href": "dashboard-portal.html#how-the-dashboard-is-organized",
-    "title": "CEP Dashboard",
-    "section": "How the dashboard is organized",
-    "text": "How the dashboard is organized\n\n\n\n\n\n\n\nPage\nWhat it shows\n\n\n\n\nOverview\nFour headline numbers, employee ratings, credit union statements, the overall rating, and a headquarters comparison\n\n\nStatements\nWhether statements come often enough, how accurate they are, and whether members understand them\n\n\nData\nA table of the responses used, plus notes on scales and what was left out"
-  },
-  {
-    "objectID": "dashboard-portal.html#how-it-was-built",
-    "href": "dashboard-portal.html#how-it-was-built",
-    "title": "CEP Dashboard",
-    "section": "How it was built",
-    "text": "How it was built\nThe dashboard is a single Quarto file using format: dashboard. Python reads the SPSS file with pyreadstat, pandas calculates the averages and percentages, and plotly draws the interactive charts. Value boxes, rows, and pages are all set with Quarto’s dashboard layout syntax:\nformat:\n  dashboard:\n    orientation: rows\n# Overview          &lt;- a page (tab) of the dashboard\n## Row {height=26%} &lt;- a row of cards on that page\nWhen the CEP data arrives, the same structure can be pointed at the Collins College admissions and survey data with only the column names changing."
-  },
-  {
-    "objectID": "css-scss.html",
-    "href": "css-scss.html",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "",
-    "text": "Quarto sites look clean out of the box, but every default site looks a lot like every other one. For a portfolio, the visual identity is part of the message. This site uses the same dark teal, black, and charcoal palette as my resume, so a hiring manager who sees both gets one consistent brand.\nQuarto gives three levels of control, from easiest to most powerful:\n\n\n\n\n\n\n\n\nLevel\nWhat you change\nExample\n\n\n\n\nBuilt in theme\nPick one of 25 Bootswatch themes in _quarto.yml\ntheme: cosmo\n\n\nCSS\nAdd plain style rules on top of a theme\nh2 { color: teal; }\n\n\nSCSS\nChange the theme’s own variables, then add rules\n$primary: #00695C;"
-  },
-  {
-    "objectID": "css-scss.html#why-style-a-quarto-site-at-all",
-    "href": "css-scss.html#why-style-a-quarto-site-at-all",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "",
-    "text": "Quarto sites look clean out of the box, but every default site looks a lot like every other one. For a portfolio, the visual identity is part of the message. This site uses the same dark teal, black, and charcoal palette as my resume, so a hiring manager who sees both gets one consistent brand.\nQuarto gives three levels of control, from easiest to most powerful:\n\n\n\n\n\n\n\n\nLevel\nWhat you change\nExample\n\n\n\n\nBuilt in theme\nPick one of 25 Bootswatch themes in _quarto.yml\ntheme: cosmo\n\n\nCSS\nAdd plain style rules on top of a theme\nh2 { color: teal; }\n\n\nSCSS\nChange the theme’s own variables, then add rules\n$primary: #00695C;"
-  },
-  {
-    "objectID": "css-scss.html#css-vs.-scss-in-plain-terms",
-    "href": "css-scss.html#css-vs.-scss-in-plain-terms",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "CSS vs. SCSS in plain terms",
-    "text": "CSS vs. SCSS in plain terms\nCSS is the language browsers use to style a page. Each rule names an element and says how it should look.\nSCSS (Sass) is CSS with extra tools. The two that matter most for Quarto:\n\nVariables. Define a color once as $brand-teal and reuse it everywhere. Change it in one place and the whole site updates.\nNesting. Write a hover style inside the rule it belongs to instead of repeating the selector.\n\nQuarto themes are built on Bootstrap, which is written in SCSS. That’s why an SCSS file can do more than a CSS file: it can change the theme’s settings before the theme is built, instead of overriding it afterward."
-  },
-  {
-    "objectID": "css-scss.html#step-1-connect-the-scss-file",
-    "href": "css-scss.html#step-1-connect-the-scss-file",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "Step 1: Connect the SCSS file",
-    "text": "Step 1: Connect the SCSS file\nThe theme is set in _quarto.yml. Listing two items layers my file on top of the Cosmo theme:\n\n\n_quarto.yml\n\nformat:\n  html:\n    theme:\n      light: [cosmo, custom.scss]"
-  },
-  {
-    "objectID": "css-scss.html#step-2-the-two-sections-of-an-scss-file",
-    "href": "css-scss.html#step-2-the-two-sections-of-an-scss-file",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "Step 2: The two sections of an SCSS file",
-    "text": "Step 2: The two sections of an SCSS file\nQuarto looks for two special comments in the file. Everything under scss:defaults changes theme variables. Everything under scss:rules adds new styles after the theme is built.\n\n\ncustom.scss (defaults)\n\n/*-- scss:defaults --*/\n$brand-teal:     #00695C;\n$brand-teal-lt:  #E0F2F1;\n$brand-black:    #111111;\n$brand-charcoal: #333333;\n\n$primary:        $brand-teal;      // buttons, links, highlights\n$body-color:     $brand-charcoal;  // paragraph text\n$headings-color: $brand-black;     // h1 to h6\n$link-color:     $brand-teal;\n$font-size-root: 17px;\n$footer-bg:      $brand-teal-lt;\n\nSetting $primary alone recolors buttons, links, active navbar items, and focus outlines across every page, because Bootstrap uses that one variable everywhere."
-  },
-  {
-    "objectID": "css-scss.html#step-3-custom-rules-and-reusable-classes",
-    "href": "css-scss.html#step-3-custom-rules-and-reusable-classes",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "Step 3: Custom rules and reusable classes",
-    "text": "Step 3: Custom rules and reusable classes\nThe rules section adds styles Bootstrap doesn’t have. Here’s the class behind the skill tags on my home page, followed by the card hover effect:\n\n\ncustom.scss (rules)\n\n/*-- scss:rules --*/\n.skill-pill {\n  display: inline-block;\n  background: $brand-teal-lt;\n  color: $brand-teal;\n  border: 1px solid rgba($brand-teal, 0.35);\n  border-radius: 999px;\n  padding: 0.2rem 0.8rem;\n  font-weight: 600;\n}\n\n.hover-card {\n  border: 1px solid #dfe5e4;\n  border-radius: 10px;\n  transition: transform 0.15s ease, box-shadow 0.15s ease;\n  &:hover {                       // nesting: applies to .hover-card:hover\n    transform: translateY(-3px);\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);\n  }\n}"
-  },
-  {
-    "objectID": "css-scss.html#step-4-use-the-classes-in-a-page",
-    "href": "css-scss.html#step-4-use-the-classes-in-a-page",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "Step 4: Use the classes in a page",
-    "text": "Step 4: Use the classes in a page\nOnce a class exists, any page can use it with Quarto’s bracket and div syntax. No HTML needed.\n\nWhat I typeWhat you see\n\n\n[Google Ads]{.skill-pill} [SEMrush]{.skill-pill}\n\n::: {.teal-callout}\n**Tip:** this box is styled by a class in custom.scss.\n:::\n\n::: {.hover-card}\nHover over me.\n:::\n\n\nGoogle Ads SEMrush\n\nTip: this box is styled by a class in custom.scss.\n\n\nHover over me."
-  },
-  {
-    "objectID": "css-scss.html#what-id-tell-someone-starting-out",
-    "href": "css-scss.html#what-id-tell-someone-starting-out",
-    "title": "Styling a Quarto Website with CSS/SCSS",
-    "section": "What I’d tell someone starting out",
-    "text": "What I’d tell someone starting out\n\n\n\n\n\n\nPractical tips\n\n\n\n\nStart with a built in theme and only change what bothers you. Most of this site’s look comes from five variables.\nPut colors in variables first. Retyping hex codes leads to slightly different teals on different pages.\nUse the browser’s Inspect tool (right click any element) to find the class name you need to target.\nKeep one SCSS file for the whole site and link it in _quarto.yml, so every page stays consistent."
+    "objectID": "projects/marketing/amc-second-feature.html#what-this-project-shows",
+    "href": "projects/marketing/amc-second-feature.html#what-this-project-shows",
+    "title": "The Second Feature: An AMC Theatres Spec Campaign",
+    "section": "What this project shows",
+    "text": "What this project shows\nThis campaign started from a single question, “what happens to theater seats after the blockbuster buzz fades?”, and turned into a full system: an insight, a mechanic, a reward structure, a business model, and a measurement plan. It is the kind of thinking I bring to client meetings: start with the audience, design the experience, and make sure the results can be measured."
   },
   {
     "objectID": "projects/marketing/gtm-tracking.html",
@@ -452,28 +536,42 @@
     "href": "projects/marketing/wellness-ranch.html",
     "title": "Wellness Ranch: Digital Strategy for a Nonprofit",
     "section": "",
-    "text": "Role: Digital Marketing Consultant, Cal Poly Pomona paid micro internship (two person team)\nTimeline: Aug 2025 to May 2026"
+    "text": "The insight: Wellness Ranch did not have a patient problem. It had a donor problem. And in a moment when AI mental health apps are everywhere, its strongest story is the one thing an app cannot offer: real connection, between people and with horses.\nClient: Wellness Ranch Equine Assisted Therapy, Rancho Cucamonga, CA\nProgram: Cal Poly Pomona paid micro internship, August 2025 to May 2026\nDeliverables: A digital marketing plan (two person team) and an on page SEO strategy report (six person team)"
   },
   {
     "objectID": "projects/marketing/wellness-ranch.html#the-challenge",
     "href": "projects/marketing/wellness-ranch.html#the-challenge",
     "title": "Wellness Ranch: Digital Strategy for a Nonprofit",
     "section": "The challenge",
-    "text": "The challenge\nWellness Ranch offers equine assisted therapy. The work showed that the real bottleneck wasn’t finding clients, it was finding donors to fund the service."
+    "text": "The challenge\nWellness Ranch offers equine assisted therapy. The original brief was about reaching more clients, but the research pointed somewhere else. Demand for the service was there. What limited how many people the ranch could serve was funding, so every marketing recommendation had to help win and keep donors."
+  },
+  {
+    "objectID": "projects/marketing/wellness-ranch.html#positioning",
+    "href": "projects/marketing/wellness-ranch.html#positioning",
+    "title": "Wellness Ranch: Digital Strategy for a Nonprofit",
+    "section": "Positioning",
+    "text": "Positioning\nWe framed the brand around person to person therapy at a time when more people are being offered chatbot and app based mental health tools. That gives donors a clear reason to fund the ranch: their money pays for human and animal connection that technology cannot replace."
   },
   {
     "objectID": "projects/marketing/wellness-ranch.html#what-i-delivered",
     "href": "projects/marketing/wellness-ranch.html#what-i-delivered",
     "title": "Wellness Ranch: Digital Strategy for a Nonprofit",
     "section": "What I delivered",
-    "text": "What I delivered\n\nA digital marketing strategy with market segmentation, a SWOT analysis, and integrated channel recommendations\nA brand positioning framework built around the person to person nature of the therapy\nA segmented email strategy for donors, current clients, and prospective clients\nSEMrush SEO work: keyword research, on page recommendations, and tracking\nA client presentation with a phased action plan"
+    "text": "What I delivered\n\n\nPlan\n\nDigital marketing plan\nMarket segmentation, a SWOT analysis, the brand positioning framework, and integrated channel recommendations with a paid search budget built on an estimated $2.12 cost per click.\n\n\n\nEmail\n\nSegmented email strategy\nSeparate tracks for donors, current clients, and prospective clients, each with its own message and call to action.\n\n\n\nSEO\n\nOn page SEO strategy\nSEMrush keyword research, an audit of the current site, and page by page recommendations.\n\n\n\nPresentation\n\nClient presentation\nA recommendation deck and phased action plan presented to the organization’s leadership, which was well received."
   },
   {
     "objectID": "projects/marketing/wellness-ranch.html#key-numbers-from-the-seo-audit",
     "href": "projects/marketing/wellness-ranch.html#key-numbers-from-the-seo-audit",
     "title": "Wellness Ranch: Digital Strategy for a Nonprofit",
     "section": "Key numbers from the SEO audit",
-    "text": "Key numbers from the SEO audit\n\n\n\nMeasure\nFinding\n\n\n\n\nSite health\n87%, with 0 critical errors\n\n\nMobile vs. desktop performance\n65 vs. 92\n\n\nHomepage word count\n169 vs. about 920 for competitors\n\n\nImages missing alt text\n25 of 97"
+    "text": "Key numbers from the SEO audit\n\n\n\n\n\n\n\n\nMeasure\nFinding\nWhat it means\n\n\n\n\nSite health\n87%, with 0 critical errors\nA solid technical base to build on\n\n\nMobile vs. desktop performance\n65 vs. 92\nMost visitors are on phones, so mobile speed is the first fix\n\n\nHomepage word count\n169 vs. about 920 for competitors\nToo little content for Google to understand the services\n\n\nImages missing alt text\n25 of 97\nAn easy accessibility and SEO win"
+  },
+  {
+    "objectID": "projects/marketing/wellness-ranch.html#what-this-project-shows",
+    "href": "projects/marketing/wellness-ranch.html#what-this-project-shows",
+    "title": "Wellness Ranch: Digital Strategy for a Nonprofit",
+    "section": "What this project shows",
+    "text": "What this project shows\nThe most useful thing I did was question the brief. Reframing the goal from patients to donors changed the audience, the message, and the channels, which is the same kind of conversation I now have with clients when the numbers point somewhere other than where they expected."
   },
   {
     "objectID": "projects/analytics/case31-series.html",

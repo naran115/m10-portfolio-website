@@ -1,0 +1,111 @@
+---
+title: "The Second Feature: An AMC Theatres Spec Campaign"
+subtitle: "BRAND CAMPAIGN · LOYALTY · IN THEATER ENGAGEMENT"
+description: "A spec brand campaign for AMC Theatres by Aldo Naranjo: an in app trailer reel vote and a four step reward path that turns blockbuster audiences into indie film audiences during the quiet weeks between releases."
+order: 0
+image: images/amc-cover.jpg
+categories: [Brand Campaign, Loyalty, Mobile App, Spec Work]
+---
+
+::: {.teal-callout}
+**The insight:** the audience for the small film is already in the building. They just came for something else.
+:::
+
+**Type:** Spec campaign (self initiated, not commissioned by AMC)\
+**My role:** Concept, campaign strategy, reward design, and the pitch deck, with an app mockup in Figma\
+**Audience for the pitch:** AMC's marketing and programming leadership
+
+![](images/amc-cover.jpg){.shot fig-alt="Title slide: Indie Films, Beyond Blockbusters at AMC"}
+
+## The problem
+
+Blockbusters fill seats, but only while the film is new. Once the urgency fades, theaters face weeks with no big release, and the smaller films playing in those weeks rarely get the attention they need. The audience that could fill those seats walks right past those posters on the way into the tentpole.
+
+![](images/amc-problem.jpg){.shot fig-alt="Problem slide: blockbusters fill seats, everyone else picks up the slack"}
+
+## The idea: The Second Feature
+
+The trailer reel is the one moment when an audience has their phones down and the sound up. The Second Feature uses that moment. Before a blockbuster starts, AMC shows four trailers for smaller films and asks one question: *which one are you going to see?* Guests vote with one tap in the AMC app, and the vote becomes the start of a short, rewarding path back to the theater.
+
+## How it works
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4 .hover-card}
+[Step 01]{.eyebrow}
+
+#### The prompt
+A short card and four trailers play about thirty seconds before the feature.
+:::
+::: {.g-col-12 .g-col-md-4 .hover-card}
+[Step 02]{.eyebrow}
+
+#### The vote
+One tap in the AMC app picks a film. The vote is tied to the guest's account.
+:::
+::: {.g-col-12 .g-col-md-4 .hover-card}
+[Step 03]{.eyebrow}
+
+#### First return
+Coming back to see the chosen film earns a free popcorn, and the set begins.
+:::
+::: {.g-col-12 .g-col-md-4 .hover-card}
+[Step 04]{.eyebrow}
+
+#### Second return
+The next film in the set earns popcorn and a drink.
+:::
+::: {.g-col-12 .g-col-md-4 .hover-card}
+[Step 05]{.eyebrow}
+
+#### Third return
+The third film earns 50% off a buddy ticket, so the guest brings someone new.
+:::
+::: {.g-col-12 .g-col-md-4 .hover-card}
+[Step 06]{.eyebrow}
+
+#### The complete set
+Finishing all four earns a companion seat to the next blockbuster, which starts the next cycle.
+:::
+:::
+
+Rewards grow with every visit, so nobody walks away empty handed, and the structure keeps the data clean: every vote and every return is a real signal of interest, not a contest entry.
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![](images/amc-how.jpg){.shot fig-alt="How it works slide with six steps"}
+:::
+::: {.g-col-12 .g-col-md-6}
+![](images/amc-app.jpg){.shot fig-alt="AMC app mockup showing the four films to vote on"}
+:::
+:::
+
+## Why it works for AMC
+
+| Principle | What it means |
+|:--|:--|
+| **AMC controls the pipeline** | AMC picks the four films, the blockbuster they attach to, and when each run opens and closes. It is not always on; it targets specific showings over a six to eight week window. |
+| **AMC buys awareness instead of renting it** | The attention stays in house and points at the films AMC needs to fill seats for, rather than going to outside ad platforms. |
+| **Points are a deposit, not a giveaway** | Distributors fund the rewards against their trailer slot, and AMC holds the currency until it is redeemed. |
+| **The run pays for the quiet weeks** | Votes are matched to ticket scans, giving AMC trailer to ticket attribution no one else in the chain can produce. That proof helps program the weeks when nothing big is out. |
+
+![](images/amc-business.jpg){.shot fig-alt="Business side slide with four principles"}
+
+## How success is measured
+
+The primary goal is **admissions to the four films**: did more people see movies that had limited visibility? Supporting metrics:
+
+- **Participation rate:** share of guests who vote during the trailer reel
+- **Completion rate:** share of voters who finish the full set
+- **Concessions redeemed:** popcorn and drink rewards claimed during return visits
+- **Trailer to ticket attribution:** votes matched to ticket scans for each film
+
+## Risks I planned for
+
+- **Profit is not tied to completion.** Every return visit is a ticket sale, so the program pays off even when guests stop after one or two films.
+- **A grace window** keeps guests from giving up if they miss a film before it leaves theaters.
+- **Staggered release dates** need advance coordination with distributors so all four films are playing during the run.
+- **Phones in the theater.** The vote happens before the feature, and a reminder to put phones away right after it backs up the standard on screen announcement.
+
+## What this project shows
+
+This campaign started from a single question, "what happens to theater seats after the blockbuster buzz fades?", and turned into a full system: an insight, a mechanic, a reward structure, a business model, and a measurement plan. It is the kind of thinking I bring to client meetings: start with the audience, design the experience, and make sure the results can be measured.

@@ -33,7 +33,7 @@
 
 /* other quarto variables */
 :root {
-  --quarto-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --quarto-font-monospace: "JetBrains Mono", ui-monospace, monospace;
 }
 
 code span.al {
@@ -176,4 +176,4 @@ code span.wa {
   content: "</";
 }
 
-/*# sourceMappingURL=5958b9b1823138480980a6d9d826fad2.css.map */
+/*# sourceMappingURL=73461b3392e3d7017cbdef28bc3f90f0.css.map */

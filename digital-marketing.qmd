@@ -15,7 +15,7 @@ listing:
   feed: false
 ---
 
-These projects come from agency work, a paid consulting internship, and community events. Each one follows the same structure: the problem, what I did, and what changed.
+These projects come from agency work, a self initiated brand campaign for AMC Theatres, a paid consulting internship, and community events. Each one follows the same structure: the problem, what I did, and what changed.
 
 ::: {#dm-projects}
 :::
