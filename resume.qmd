@@ -5,13 +5,7 @@ description: "Resume of Aldo Naranjo: Account Executive at Unbiazed LLC, MS Digi
 toc: false
 ---
 
-::: {.resume-head}
-::: {.resume-summary}
-Account executive with a PPC analyst background, so every client conversation is grounded in real performance data. I lead client meetings, build the decks behind them, guide website work with our design team, and manage paid search, tracking, and reporting across 15 accounts.
-:::
-
 [Download PDF](files/Aldo_Naranjo_Resume.pdf){.big-button download="Aldo_Naranjo_Resume.pdf"}
-:::
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-lg-8}
@@ -65,22 +59,6 @@ USC Athletics [JAN 2022 → MAY 2022]{.tl-date}
 :::
 :::
 
-## Selected projects
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-6 .hover-card}
-[Brand campaign]{.eyebrow}
-
-**[The Second Feature · AMC Theatres](projects/marketing/amc-second-feature.qmd)**\
-An in app trailer reel vote and four step reward path that sends blockbuster audiences to smaller films.
-:::
-::: {.g-col-12 .g-col-md-6 .hover-card}
-[Analytics]{.eyebrow}
-
-**[Member Insights · credit union survey](presentation.qmd)**\
-Survey analysis and a structural equation model in R, presented as a Revealjs deck.
-:::
-:::
 :::
 
 ::: {.g-col-12 .g-col-lg-4}
