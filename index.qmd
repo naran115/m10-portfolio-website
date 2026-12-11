@@ -14,90 +14,77 @@ title-block-banner: false
 ::: {}
 # Aldo Naranjo {.unnumbered .unlisted}
 
-[Account Executive · Digital Marketing · Paid Search + Analytics]{.hero-role}
+[Account Executive · Digital Marketing]{.hero-role}
 
-I'm an Account Executive at Unbiazed, a digital marketing agency in Brea, CA, and a graduate student in Cal Poly Pomona's MS in Digital Marketing program. I run client meetings, build the decks behind them, and back every recommendation with real performance data.
+I run client meetings, build the decks behind them, and back every recommendation with real performance data. This site is for hiring managers looking for someone who can own client relationships and prove results.
 
-[See my work →](#explore){.big-button} [Resume](resume.qmd){.ghost-button}
+[See my work](#work){.big-button} [Resume](resume.qmd){.ghost-button}
 :::
 :::
 
-::: {.teal-callout}
-**Who this site is for.** Hiring managers and recruiters looking for someone who can own client relationships in digital marketing and back up every recommendation with data. Each project shows the problem, what I did, and the result.
+::: {.spec-sheet}
+::: {}
+[3[x]{.spec-unit}]{.spec-value}
+[Monthly leads after a Google Ads bidding rebuild]{.spec-label}
+:::
+::: {}
+[15]{.spec-value}
+[Client accounts across paid search, tracking, and reporting]{.spec-label}
+:::
+::: {}
+[4[films]{.spec-unit}]{.spec-value}
+[Per run in my AMC campaign, rewarded on every return]{.spec-label}
+:::
+::: {}
+[2[lang]{.spec-unit}]{.spec-value}
+[Bilingual in English and Spanish]{.spec-label}
+:::
 :::
 
-## About me
+## Start here {#work}
 
-My role grew out of PPC Analyst work, so I came into account management knowing the Google Ads, tracking, and reporting side of every account. Today I lead client meetings, create the presentation decks for them, and walk our design team through new website pages before they go live. I'm based in the Cerritos and Lakewood area and I'm bilingual in English and Spanish.
+```{=html}
+<div class="doors">
+  <a class="door" href="projects/marketing/amc-second-feature.html">
+    <span class="eyebrow">Featured</span>
+    <h3>The Second Feature</h3>
+    <p>A brand campaign for AMC Theatres that turns blockbuster crowds into indie film audiences.</p>
+    <span class="door-arrow">VIEW CASE STUDY →</span>
+  </a>
+  <a class="door" href="digital-marketing.html">
+    <span class="eyebrow">Digital Marketing</span>
+    <h3>Client work</h3>
+    <p>Paid search, conversion tracking, and a nonprofit strategy built on one key insight.</p>
+    <span class="door-arrow">SEE PROJECTS →</span>
+  </a>
+  <a class="door" href="analytics.html">
+    <span class="eyebrow">Marketing Analytics</span>
+    <h3>Data and models</h3>
+    <p>Survey research, structural equation modeling, SQL, and a Revealjs deck.</p>
+    <span class="door-arrow">SEE PROJECTS →</span>
+  </a>
+</div>
+```
 
-My path into marketing started in theater at USC. That training still shows up in how I work with clients: I listen for what they actually need, I think about the audience before the channel, and I explain the numbers in plain language.
-
-## Highlights
+## About
 
 ::: {.grid}
-::: {.g-col-12 .g-col-md-4 .stat-card}
-[3x]{.stat-number}
-Monthly leads after rebuilding a Google Ads account's bidding strategy
+::: {.g-col-12 .g-col-md-7}
+I'm an Account Executive at Unbiazed, a digital marketing agency in Brea, CA, and a graduate student in Cal Poly Pomona's MS in Digital Marketing program. My role grew out of PPC Analyst work, so I know the Google Ads, tracking, and reporting side of every account I manage. I also walk our design team through new website pages before they go live.
+
+I started in theater at USC. That training still shapes how I work with clients: listen first, think about the audience before the channel, and explain the numbers in plain language.
 :::
-::: {.g-col-12 .g-col-md-4 .stat-card}
-[15]{.stat-number}
-Client accounts supported across paid search, tracking, and reporting
-:::
-::: {.g-col-12 .g-col-md-4 .stat-card}
-[4 films]{.stat-number}
-per run in my AMC spec campaign, with a reward that grows on every return visit
-:::
-:::
+::: {.g-col-12 .g-col-md-5}
+[Education]{.eyebrow}
 
-## Skills
+**MS, Digital Marketing**\
+[Cal Poly Pomona · 2025 to present]{.small-muted}
 
-[Client meetings and decks]{.skill-pill} [Design team briefs]{.skill-pill} [Google Ads]{.skill-pill} [Meta Ads]{.skill-pill} [Google Analytics 4]{.skill-pill} [Google Tag Manager]{.skill-pill} [Looker Studio]{.skill-pill} [SEMrush and SEO]{.skill-pill} [SQL and BigQuery]{.skill-pill} [R and Quarto]{.skill-pill} [Survey research and SEM]{.skill-pill} [Bilingual English and Spanish]{.skill-pill}
+**BA, Theater · Minor, Cinematic Arts**\
+[University of Southern California · 2019 to 2022]{.small-muted}
 
-**Certifications:** Google Analytics, Google Ads, HubSpot Inbound Marketing, SEMrush SEO Toolkit, SEMrush Content Marketing, and Excel Pivot Tables.
+[Toolkit]{.eyebrow}
 
-## Education
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-6 .hover-card}
-[Graduate]{.eyebrow}
-
-**MS in Digital Marketing**, Cal Poly Pomona\
-Aug 2025 to present\
-[AI in Marketing · Consumer Psychology · Marketing Research · SQL and Analytics · Statistics in R]{.small-muted}
-:::
-::: {.g-col-12 .g-col-md-6 .hover-card}
-[Undergraduate]{.eyebrow}
-
-**BA in Theater, Minor in Cinematic Arts**, University of Southern California\
-2019 to 2022
-:::
-:::
-
-## Explore my work {#explore}
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-4 .hover-card}
-[01]{.eyebrow}
-
-#### Digital Marketing
-The AMC Second Feature campaign, a paid search turnaround, conversion tracking, and nonprofit strategy.
-
-[See projects →](digital-marketing.qmd){.big-button}
-:::
-::: {.g-col-12 .g-col-md-4 .hover-card}
-[02]{.eyebrow}
-
-#### Marketing Analytics
-Survey analysis, structural equation modeling, SQL, BigQuery, and dashboards.
-
-[See projects →](analytics.qmd){.big-button}
-:::
-::: {.g-col-12 .g-col-md-4 .hover-card}
-[03]{.eyebrow}
-
-#### Member Insights Deck
-A Revealjs presentation that turns a credit union survey into three decisions.
-
-[View the deck →](presentation.qmd){.big-button}
+[Google Ads]{.skill-pill} [GA4]{.skill-pill} [Tag Manager]{.skill-pill} [Meta Ads]{.skill-pill} [Looker Studio]{.skill-pill} [SEMrush]{.skill-pill} [SQL]{.skill-pill} [R]{.skill-pill}
 :::
 :::

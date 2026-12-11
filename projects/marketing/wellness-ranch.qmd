@@ -7,6 +7,25 @@ image: images/wellness-ranch.png
 categories: [Strategy, Brand Positioning, SEO, Nonprofit]
 ---
 
+::: {.facts}
+::: {}
+[Client]{.eyebrow}
+**Nonprofit, equine therapy**
+:::
+::: {}
+[Team]{.eyebrow}
+**2 person plan · 6 person SEO**
+:::
+::: {}
+[Key shift]{.eyebrow}
+**Patients → donors**
+:::
+::: {}
+[Tools]{.eyebrow}
+**SEMrush · email · paid search**
+:::
+:::
+
 ::: {.teal-callout}
 **The insight:** Wellness Ranch did not have a patient problem. It had a donor problem. And in a moment when AI mental health apps are everywhere, its strongest story is the one thing an app cannot offer: real connection, between people and with horses.
 :::

@@ -7,13 +7,30 @@ image: images/amc-cover.jpg
 categories: [Brand Campaign, Loyalty, Mobile App, Spec Work]
 ---
 
+::: {.facts}
+::: {}
+[Type]{.eyebrow}
+**Spec brand campaign**
+:::
+::: {}
+[My role]{.eyebrow}
+**Concept, strategy, deck**
+:::
+::: {}
+[Channel]{.eyebrow}
+**AMC app + trailer reel**
+:::
+::: {}
+[Goal]{.eyebrow}
+**Admissions to 4 indie films**
+:::
+:::
+
 ::: {.teal-callout}
 **The insight:** the audience for the small film is already in the building. They just came for something else.
 :::
 
-**Type:** Spec campaign (self initiated, not commissioned by AMC)\
-**My role:** Concept, campaign strategy, reward design, and the pitch deck, with an app mockup in Figma\
-**Audience for the pitch:** AMC's marketing and programming leadership
+Self initiated and not commissioned by AMC. I developed the concept, campaign strategy, and reward design, and built the pitch deck with an app mockup in Figma for AMC's marketing and programming leadership.
 
 ![](images/amc-cover.jpg){.shot fig-alt="Title slide: Indie Films, Beyond Blockbusters at AMC"}
 

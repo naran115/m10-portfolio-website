@@ -6,8 +6,25 @@ image: images/google-ads.png
 categories: [Google Ads, PPC, Lead Generation]
 ---
 
-**Role:** PPC Analyst, Unbiazed LLC\
-**Account:** Waste management lead generation
+::: {.facts}
+::: {}
+[Role]{.eyebrow}
+**PPC Analyst, Unbiazed**
+:::
+::: {}
+[Account]{.eyebrow}
+**Lead generation**
+:::
+::: {}
+[Fix]{.eyebrow}
+**Bid strategy sequence**
+:::
+::: {}
+[Result]{.eyebrow}
+**About 3x monthly leads**
+:::
+:::
+
 
 ## The problem
 
