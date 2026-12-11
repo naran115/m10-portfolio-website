@@ -22,22 +22,26 @@ I run client meetings, build the decks behind them, and back every recommendatio
 :::
 :::
 
-::: {.spec-sheet}
+::: {.spec-sheet .work-sheet}
 ::: {}
-[3[x]{.spec-unit}]{.spec-value}
-[Monthly leads after a Google Ads bidding rebuild]{.spec-label}
+[01 · Clients]{.eyebrow}
+[Client meetings]{.spec-value}
+[I lead the meetings and build the decks that walk clients through results and next steps.]{.spec-label}
 :::
 ::: {}
-[15]{.spec-value}
-[Client accounts across paid search, tracking, and reporting]{.spec-label}
+[02 · Creative]{.eyebrow}
+[Campaign ideas]{.spec-value}
+[Concepts built around an insight, like my AMC Second Feature campaign.]{.spec-label}
 :::
 ::: {}
-[4[films]{.spec-unit}]{.spec-value}
-[Per run in my AMC campaign, rewarded on every return]{.spec-label}
+[03 · Performance]{.eyebrow}
+[Paid search + tracking]{.spec-value}
+[Google Ads, Meta, and conversion tracking in Tag Manager and GA4.]{.spec-label}
 :::
 ::: {}
-[2[lang]{.spec-unit}]{.spec-value}
-[Bilingual in English and Spanish]{.spec-label}
+[04 · Insight]{.eyebrow}
+[Research + analytics]{.spec-value}
+[Survey research, modeling in R, and SQL that turn data into decisions.]{.spec-label}
 :::
 :::
 
